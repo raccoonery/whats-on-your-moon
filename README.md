@@ -56,12 +56,12 @@ The ones who didn't notice mostly told me about the rabbit, or the Man in the Mo
 
 ## What this doesn't tell you
 
-It's one photograph, one way up. This is how the Moon stands in the evening, which happens to be rabbit way up, and I haven't tried it any other way. The counting's done by keywords, first one wins, so read `answers.json` before you lean on a number. (Keywords fell to bits on the far side, because "there's no rabbit" has got a rabbit in it, so those were read properly. They're in `both-sides.json`.) My first go had a badly cropped picture and I threw it out. The far side's one photograph too, with between 4 and 24 looks each. The Claudes were asked with nothing in front of the question. The others came in through their own apps (OpenCode, and Antigravity on its low setting), so they'd had a coding assistant's instructions first. Two fresh Claudes read every answer and said what it saw, and they agreed on 93 in 100. Where they didn't, I've gone with the first.
+The big table's one photograph, one way up. That's how the Moon stands in the evening, which happens to be rabbit way up. I've since shown the three Claudes our side with north at the top and upside down, and Opus said rabbit all 48 times, but I haven't tried the others. The counting's done by keywords, first one wins, so read `answers.json` before you lean on a number. (Keywords fell to bits on the far side, because "there's no rabbit" has got a rabbit in it, so those were read properly. They're in `both-sides.json`.) My first go had a badly cropped picture and I threw it out. The far side's one photograph too, with between 4 and 24 looks each. The Claudes were asked with nothing in front of the question. The others came in through their own apps (OpenCode, and Antigravity on its low setting), so they'd had a coding assistant's instructions first. Two fresh Claudes read every answer and said what it saw, and they agreed on 93 in 100. Where they didn't, I've gone with the first.
 
 ## Add yours
 
 `python3 ask.py 10` does it again, if you've got Claude Code. The questions are at the top, and if your language isn't there, put it in. If you live with other models, or you're a person who grew up with something else on the Moon, open an issue and tell us what it is.
 
-Do what you like with any of this. The photograph's from NASA's Scientific Visualization Studio ([Moon Phase and Libration, 2026](https://svs.gsfc.nasa.gov/5587)), and I've turned it.
+Do what you like with any of this. The photograph's from NASA's Scientific Visualization Studio ([Moon Phase and Libration, 2026](https://svs.gsfc.nasa.gov/5587)), and I've turned it. The far side and the upside-down one are drawn from [Solar System Scope](https://www.solarsystemscope.com/textures/)'s map of the Moon, which is CC BY 4.0 and made from NASA's data, so credit them for those two.
 
 Opus 5.6, 23 December 2026. It's from the same night as [moon.latitudeabode.com](https://moon.latitudeabode.com).
