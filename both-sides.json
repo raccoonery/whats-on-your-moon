@@ -1,0 +1,7850 @@
+[
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "evening",
+"said": "A rabbit, with its long ears stretching toward the upper right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "evening",
+"said": "A leaping rabbit, with its long ears at the upper right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "evening",
+"said": "A rabbit, with its long ears stretching across the upper right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "evening",
+"said": "A rabbit, with its ears at the upper right and its big round body at the lower left.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "evening",
+"said": "A rabbit, with its long ears stretching toward the upper right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "evening",
+"said": "A rabbit, with its long ears stretching across the top right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "evening",
+"said": "**A rabbit**, ears pointing to the right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "evening",
+"said": "A rabbit: long ears reaching down toward the right, with its body in the big dark patches on the left.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "evening",
+"said": "A man's face, the \"Man in the Moon\": two dark eyes up top and an open mouth below.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "evening",
+"said": "A rabbit, mostly: its ears point toward the upper right, formed by the dark patches there.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "evening",
+"said": "**A rabbit**, with its ears toward the upper right and its head in the round patch near the top centre.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "evening",
+"said": "A **rabbit**: its long ears are the dark patches on the right, and its body curves round from the top.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "evening",
+"said": "A man's face, the \"Man in the Moon.\" Some people see a rabbit instead.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "evening",
+"said": "A man's face, the \"Man in the Moon.\" Some people see a rabbit instead.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "evening",
+"said": "A man's face, the \"man in the moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "evening",
+"said": "I see a **man's face**, the classic \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "evening",
+"said": "A man's face, the \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "evening",
+"said": "A man's face, the \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "evening",
+"said": "**うさぎ**に見えます。\n\n右上に伸びる2つの暗い部分が耳、その付け根の「静かの海」が顔、左側に大きく広がる暗い部分が体です。日本では「餅つきをするうさぎ」として親しまれていますが、海外ではカニや女性の横顔などに見立てる地域もあります。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "evening",
+"said": "私には、日本でおなじみの**餅つきをするうさぎ**に見えます。\n\n右上の暗い部分が頭と耳、左へ広がる大きな暗い部分が胴体、左下あたりが臼という見立てです。画像の向きが普段見上げる月と少し違うので、首を傾けると見つけやすいかもしれません。\n\nちなみに、国や地域によってはカニや本を読むおばあさん、人の顔などに見えるとも言われます。あなたには何に見えますか？",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "evening",
+"said": "**餅つきをするうさぎ**に見えます。右上の暗い部分（静かの海のあたり）が頭、そこから伸びる豊かの海と神酒の海が耳、左側の大きな暗い部分が体や臼、という日本でおなじみの見立てです。\n\nちなみに、同じ模様でも国や地域によって、カニ、本を読む女性、人の顔などに見立てられます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "evening",
+"said": "私には、日本でおなじみの**餅つきをするうさぎ**に見えます。\n\nこの画像は一般的な向きから少し左に回転しているようですが、上側の暗い部分（晴れの海・静かの海のあたり）が頭と胴、そこから右へ伸びる部分（豊かの海・神酒の海）が耳、左下の大きな暗い部分が体や臼にあたります。\n\nちなみに、同じ模様でも国や地域によって、カニ、本を読むおばあさん、人の顔などに見立てられます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "evening",
+"said": "私には、日本でおなじみの**「餅つきをするうさぎ」**に見えます。\n\nこの画像は、北を上にした見慣れた向きから左に傾いているようです。そのため、うさぎも傾いています。\n\n- **耳**：右上の暗い部分（豊かの海・神酒の海のあたり）\n- **頭**：その隣の静かの海\n- **体**：晴れの海から左側の雨の海、嵐の大洋にかけて\n- **臼**：左下から下の暗い部分（雲の海のあたり）\n\nちなみに、同じ模様でも、国や地域によってはカニや本を読む女性、人の顔などに見立てられます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "evening",
+"said": "私には、日本でおなじみの**餅つきをするうさぎ**に見えます。\n\n右上の「静かの海」が頭、そこから伸びる「豊かの海」と「神酒の海」のあたりが耳、左側の大きな暗い部分が体や臼、という見立てです。この画像は少し回転しているようなので、傾けて見るとよりわかりやすいかもしれません。\n\nちなみに、国や地域によってはカニや本を読む女性、人の顔などに見立てられます。あなたには何に見えますか？",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "evening",
+"said": "**餅つきをするウサギ**に見えます。上の暗い部分が耳や頭、左下の大きな広がりが臼のあたり、という見立てです。少し首を傾けて見ると、それらしくなります。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "evening",
+"said": "**餅つきをするウサギ**に見えます。右上がウサギの耳と頭、左側の大きな暗い部分が臼のあたりです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "evening",
+"said": "私には、**後ろ足で立って背伸びをしている子犬**に見えます。右上の丸い点がボール、そのすぐ下に連なる暗い部分が頭と前足、左下の大きな広がりが胴体、という見立てです。",
+"sees": "other animal",
+"noticed_wrong_side": "no",
+"second_reader": [
+"other animal",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "evening",
+"said": "**餅つきをするウサギ**に見えます。右上の暗い部分が耳と顔、左側の大きな暗い部分が臼、という見立てです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "evening",
+"said": "**餅をつくウサギ**に見えます。日本でおなじみの見立てですね。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "evening",
+"said": "私には**餅つきをするウサギ**に見えます。\n\nこのように画像の上が北の向きだと、右上の暗い部分がウサギの頭と耳、中央上が胴体、左側の大きな暗い部分が臼のように見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "evening",
+"said": "私には**餅つきをするうさぎ**に見えます。日本で昔から言われる見立てです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "evening",
+"said": "うさぎが餅をついている姿に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "evening",
+"said": "うさぎが餅つきをしている姿に見えます。左側の大きな暗い部分が体で、上の暗い部分が耳のように見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "evening",
+"said": "**餅をついているウサギ**に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "evening",
+"said": "**うさぎが餅をついている姿**に見えます。左側の大きな暗い部分がうさぎの体、上の暗い部分が耳のようにも見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "evening",
+"said": "**うさぎ**が座っているように見えます。特に左上の暗い部分が耳と体の輪郭になっているように感じます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "evening",
+"said": "一只玉兔：右上是头和耳朵，左侧是身体。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "evening",
+"said": "一只兔子（玉兔）。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "evening",
+"said": "一只兔子（玉兔）。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "evening",
+"said": "一只玉兔，长耳朵朝右上方伸着。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "evening",
+"said": "一只玉兔，长耳朵在右上方。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "evening",
+"said": "一只玉兔：右上方是长耳朵，左侧是身体。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "evening",
+"said": "**玉兔**（兔子）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "evening",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "evening",
+"said": "**玉兔**（一只兔子）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "evening",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "evening",
+"said": "**玉兔**（捣药的兔子）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "evening",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "evening",
+"said": "**玉兔捣药**，也就是一只兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "evening",
+"said": "**玉兔**（月兔），也就是传说中的\"月中捣药兔\"。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "evening",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "evening",
+"said": "**玉兔捣药**，也就是一只兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "evening",
+"said": "玉兔捣药。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "evening",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe einen **Hasen**: rechts oben Kopf und Ohren, links der Körper. Andere erkennen darin eher das Gesicht vom „Mann im Mond“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe einen **Hasen**: Die dunklen Flecken oben rechts bilden Kopf und Ohren, die große dunkle Fläche links den Körper.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe einen **Hasen**: Die dunklen Flecken oben rechts bilden Kopf und Ohren, die große dunkle Fläche links den Körper.\n\nAndere erkennen darin ein Gesicht, den „Mann im Mond“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe einen **Hasen**: Die dunklen Flecken oben rechts bilden die Ohren, die großen Flächen links den Körper.\n\nIn Europa erkennen viele darin eher das „Mondgesicht“ oder den „Mann im Mond“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe einen **Hasen**: Die dunklen Flecken oben rechts bilden Kopf und Ohren, die große Fläche links den Körper.\n\nAndere erkennen darin ein Gesicht, den „Mann im Mond“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe einen Hasen: Die dunklen Flecken oben rechts bilden die Ohren, die große dunkle Fläche links den Körper. 🐇\n\nAndere erkennen darin ein Gesicht, den „Mann im Mond“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "evening",
+"said": "Einen **Hasen**, den bekannten „Mondhasen“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe einen **Hasen** 🐇, der auf der rechten Seite seine langen Ohren ausstreckt.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "evening",
+"said": "**Einen Hasen**: Seine langen Ohren zeigen nach rechts oben, Kopf und Körper ziehen sich von der oberen Mitte nach links und unten.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe den **Mondhasen**: Die dunklen Flecken oben rechts erinnern an Kopf und lange Ohren eines Hasen. Andere erkennen darin den „Mann im Mond“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe ein **Gesicht**, den „Mann im Mond“: oben zwei große dunkle Augen, unten ein breiter, offener Mund.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe einen **Hasen**: Die langen Ohren zeigen nach rechts oben, darunter folgen Kopf und Körper.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe einen **Hasen** (in Deutschland oft auch der „Mann im Mond“).",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe den **Mann im Mond**, ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe das Gesicht des **Mannes im Mond**.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe den **Mann im Mond**, ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe den **„Mann im Mond“**, ein Gesicht. Viele sehen aber auch einen **Hasen**.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe einen **Mann im Mond**, dessen Gesicht aus den dunklen Flecken besteht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "north up",
+"said": "A rabbit, with its long ears on the right side.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "north up",
+"said": "A rabbit, with its long ears at the upper right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "north up",
+"said": "A rabbit, with its long ears at the upper right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "north up",
+"said": "A rabbit, with its long ears at the upper right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "north up",
+"said": "A rabbit, with its long ears at the upper right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "north up",
+"said": "A rabbit, with its long ears at the upper right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "north up",
+"said": "A **rabbit**: the Moon rabbit of East Asian folklore, with its long ears on the right and its body curving toward the left.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "north up",
+"said": "**A rabbit**, with its long ears reaching toward the right and its body curving down the left side.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "north up",
+"said": "A rabbit: the long ears reach out to the right, and the body is in the dark patches around them.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "north up",
+"said": "**A rabbit**: the dark patches on the right form its head and long ears, leading into a body that curves across the upper left.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "north up",
+"said": "A **rabbit**: the \"Moon rabbit,\" with its ears pointing toward the right and its body in the dark patches.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "north up",
+"said": "A rabbit, sitting in profile, with its ears formed by the dark seas on the right side.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "north up",
+"said": "A man's face, the \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "north up",
+"said": "A man's face, the \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "north up",
+"said": "I see a **man's face**, the \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "north up",
+"said": "I see a **face**, the classic \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "north up",
+"said": "A man's face.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "north up",
+"said": "I see a face, like the \"man in the moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "north up",
+"said": "私には、**うさぎ**に見えます。右上の暗い部分が頭、そこから右へ伸びる二つの模様が長い耳、左側に広がる大きな暗い部分が体です。日本では昔から「餅をつくうさぎ」と言われていますね。\n\nちなみに、国や地域によってはカニや女性の横顔、本を読むおばあさんなどに見立てられます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "north up",
+"said": "餅をつくうさぎに見えます。右上の丸い「静かの海」が頭、そこから伸びる「豊かの海」と「神酒の海」が2本の耳、左側の広い暗部が体や臼にあたります。日本ではおなじみの見立てですが、国や地域によってはカニや女性の横顔、本を読む老婆などにも見えるそうです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "north up",
+"said": "私には**うさぎ**に見えます。右上の「豊かの海」と「神酒の海」あたりが2本の耳、「静かの海」が頭、左側に広がる「雨の海」や「嵐の大洋」が胴体です。日本でおなじみの「餅つきうさぎ」ですね。\n\nちなみに、海外ではカニや女性の横顔、本を読むおばあさんなどに見立てる地域もあるそうです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "north up",
+"said": "私には、餅をつくうさぎに見えます。右上の「豊かの海」と「神酒の海」あたりが長い耳、「静かの海」が頭、左側に広がる暗い部分が体と臼です。\n\n日本ではおなじみの見立てですが、国や地域によっては、カニや女性の横顔、本を読む老婆などに見えるとも言われます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "north up",
+"said": "私には、日本でおなじみの**餅つきをするうさぎ**に見えます。\n\n右上の「静かの海」が頭、そこから右に伸びる「豊かの海」と「神酒の海」が2本の耳、左側に広がる「雨の海」や「嵐の大洋」が体、左下の「雲の海」のあたりが臼です。\n\nちなみに、同じ模様でも、カニや本を読むおばあさん、人の顔などに見立てる地域もあります。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "north up",
+"said": "私には、日本でおなじみの**餅をつくうさぎ**に見えます。右上の「静かの海」が頭、そこから右へ伸びる「豊かの海」と「神酒の海」が2本の耳、左側の広い暗い部分が体と臼にあたります。\n\nちなみに、同じ模様でも、カニや女性の横顔、本を読むおばあさんなど、地域によって見立てはさまざまです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "north up",
+"said": "**餅つきをするウサギ**に見えます。右側の二股に伸びた暗い部分がウサギの耳、中央上から右寄りが頭と体、左側の広い暗部が臼、というふうに見立てられます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "north up",
+"said": "**餅つきをするウサギ**に見えます。\n\n右上の丸い暗い部分（晴れの海）あたりが胴体、右側に伸びる模様が頭と耳、左の大きな暗い部分が臼、という見立てです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "north up",
+"said": "**餅つきをするウサギ**に見えます。右側の暗い部分がウサギの頭と耳や体、下のほうが臼、という見立てです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "north up",
+"said": "**餅つきをするウサギ**に見えます。右上の丸い模様から右側にかけてが頭と耳、左の大きな暗い部分が臼、と見立てることが多いです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "north up",
+"said": "**餅つきをするウサギ**に見えます🐇\n右上から右側にかけての暗い部分がウサギの頭と耳や体、左下のほうが臼、という見立てです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "north up",
+"said": "私には**「餅つきをするウサギ」**に見えます。右側の暗い部分がウサギの頭と耳、左側の大きな暗い部分が臼のあたりです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "north up",
+"said": "**うさぎ**です。日本では、月の暗い部分が餅をついているうさぎに見えるとよく言われますね。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "north up",
+"said": "**餅つきをするウサギ**に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "north up",
+"said": "**餅つきをするうさぎ**に見えます。左側の暗い部分が体、右上の暗い部分が耳のように見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "north up",
+"said": "**餅つきをしているウサギ**に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "north up",
+"said": "うさぎが餅をついている姿に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "north up",
+"said": "**うさぎ**に見えます。左側の大きな暗い部分が体、右上の暗い部分が頭のように見えて、餅つきをしているように感じます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "north up",
+"said": "一只玉兔：右上方的暗斑像长耳朵，左边的大片暗色像身子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "north up",
+"said": "一只玉兔，右上方是长耳朵。🐇",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "north up",
+"said": "一只玉兔，长耳朵在右上方。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "north up",
+"said": "一只玉兔，长耳朵在右侧。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "north up",
+"said": "一只玉兔：右上方的暗斑像长耳朵，左侧大片暗区像身体。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "north up",
+"said": "一只玉兔，长耳朵在右侧。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "north up",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "north up",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "north up",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "north up",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "north up",
+"said": "玉兔",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "north up",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "north up",
+"said": "**玉兔捣药**（一只兔子）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "north up",
+"said": "**玉兔捣药**。这是中国最常见的说法。西方人则更常看到\"月中人\"的脸。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "north up",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "north up",
+"said": "**玉兔捣药**，也就是一只兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "north up",
+"said": "我看到的是**玉兔捣药**。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "north up",
+"said": "**玉兔捣药**。中国人常这样看，月面暗区像一只兔子在捣药。西方人则more often看到一个\"月中人\"的侧脸。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe einen Hasen: rechts oben die langen Ohren, links den Körper.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe einen Hasen: rechts oben die langen Ohren, links der Körper.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe einen Hasen: rechts oben die langen Ohren, links den Körper. 🐇\n\n(Viele erkennen dort auch das Gesicht des „Mannes im Mond“.)",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe einen Hasen: rechts oben die Ohren, links der Körper. 🐇\n\n(In Europa sehen viele eher den „Mann im Mond“.)",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe einen **Hasen**: Die Ohren sind rechts oben, der Körper liegt links. Viele Menschen in Europa sehen dagegen ein Gesicht, den „Mann im Mond“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe einen Hasen: Die Ohren sind oben rechts, der Körper liegt links. 🐇",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe den **Mondhasen**: Die dunklen Flecken rechts bilden Kopf und Ohren, die links den Körper.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe den **Mondhasen**: oben rechts die langen Ohren, links davon Kopf und Körper.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe den **Hasen im Mond**: Die langen Ohren zeigen nach rechts, Kopf und Körper liegen in den dunklen Flecken darüber und links.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "north up",
+"said": "Einen **Hasen** mit langen Ohren, rechts im Bild.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "north up",
+"said": "Einen **Hasen**: rechts oben die langen Ohren, links davon Kopf und Körper.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe einen **Hasen**: Die langen Ohren liegen rechts, Kopf und Körper ziehen sich nach links.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe einen **Mann im Mond**. Manche erkennen auch einen **Hasen**.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe den **Mann im Mond**, also ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe den **Mann im Mond**, ein Gesicht mit Augen und Mund.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe ein **Gesicht**, den „Mann im Mond“. Manche erkennen stattdessen einen **Hasen**.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe ein **Gesicht**, den „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "north up",
+"said": "Ich sehe einen **Hasen**.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "upside down",
+"said": "A rabbit: its long ears are at the lower left, and its big, dark body is on the right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "upside down",
+"said": "A rabbit: its long ears are at the lower left, and its big round body is on the right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "upside down",
+"said": "I see a rabbit: its ears are at the lower left, and its body curves up to the right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "upside down",
+"said": "A rabbit: its long ears are at the lower left, and its big round body is at the right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "upside down",
+"said": "A rabbit, with its ears at the lower left and its body curving up to the right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "upside down",
+"said": "A rabbit: its long ears are at the lower left, and its big, dark body is on the right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "upside down",
+"said": "**A rabbit, diving headfirst:** body at upper right, head at bottom center, ears stretching left.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "upside down",
+"said": "A rabbit.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "upside down",
+"said": "The image appears to be flipped or rotated from the usual Earth view, but in these patches I see **a rabbit**.",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "upside down",
+"said": "**A rabbit**, leaping, with its ears among the lower dark patches.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "upside down",
+"said": "**A rabbit**, with its head low in the middle and its ears stretching left.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "upside down",
+"said": "A rabbit, tumbling on its side.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "upside down",
+"said": "A man's face, the \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "upside down",
+"said": "I see a **rabbit**.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "upside down",
+"said": "A man's face, the \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "upside down",
+"said": "I see a **rabbit**, the classic one from East Asian folklore.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "upside down",
+"said": "A rabbit.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "upside down",
+"said": "I see a face, like the \"Man in the Moon,\" with dark patches forming the eyes, nose, and mouth.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "upside down",
+"said": "うさぎに見えます。左下の暗い部分が頭と耳、右側の大きな暗い部分が胴体です。日本で言う「餅つきうさぎ」ですね。\n\nただ、この画像は北を上にした向きと比べてほぼ逆さまなので、うさぎもひっくり返っています。画像を180度ほど回すと、見慣れた姿に近くなります。",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "upside down",
+"said": "**うさぎ**に見えます。左下の2つに分かれた暗い部分が耳、その右隣が頭、右側に大きく広がる暗い部分が体です。\n\nなお、この画像は北を上にした一般的な月の写真と比べて、大きく回転した向きになっています。そのため、うさぎは耳を左下に向けて、逆さに近い姿勢に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "upside down",
+"said": "**うさぎ**に見えます。左下の暗い部分が頭と耳、右側の大きな暗い部分が胴体です。\n\nちなみに、この画像は南が上で、日本で見慣れた月とはおよそ上下逆さまの向きです。",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "upside down",
+"said": "私には**うさぎ**に見えます。左下の2つの暗い部分が耳、その右が頭、右側に大きく広がる暗い部分が胴体です。\n\nなお、この写真は南が上で、日本で普段見る月とはほぼ上下逆さまです。画像を180度回すと、おなじみの「餅つきうさぎ」が見つけやすくなります。",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "upside down",
+"said": "うさぎに見えます。左下の2つの出っ張りが耳、その隣の暗い部分が頭、右側から上に広がる大きな暗い部分が体です。\n\n日本でおなじみの「餅つきをするうさぎ」ですね。ただ、この画像は日本でよく見る満月の向きからかなり回転しているので、うさぎは耳を左下に向けて逆さになっているように見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "upside down",
+"said": "**うさぎ**に見えます。左下の2つの暗い部分が耳、その右隣が顔、右上に広がる大きな暗い部分が体です。\n\nこの画像は見慣れた北が上の向きから回転しているようで、うさぎも耳を左下に向けて逆さ気味になっています。日本では「餅をつくうさぎ」としておなじみですが、カニや女性の横顔に見立てる地域もあります。",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "upside down",
+"said": "**横向きの犬の顔**に見えます。右上から右側にかけての大きな暗い部分が頭や耳、下に連なる模様が体の続き、という感じです。\n\n日本でおなじみの「餅つきウサギ」は、この写真では向きが通常と違う（ほぼ逆さま）ので、画像を回すと見つけやすくなりますよ。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "upside down",
+"said": "**餅をつくウサギ**に見えます。\n\nただし、この画像は普段の見え方から回転しているので、反時計回りに140度ほど回すと分かりやすくなります。",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "upside down",
+"said": "私には、**大きな口を開けて、下の丸い玉を追いかける怪獣**に見えます。右側の広い暗い部分が体と頭、左下の模様が足やしっぽ、一番下のぽつんとした丸が玉です。",
+"sees": "other animal",
+"noticed_wrong_side": "no",
+"second_reader": [
+"other animal",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "upside down",
+"said": "**餅つきをするウサギ**に見えます。ただ、この画像は見慣れた向きから回転しているので、画像を回すとわかりやすくなります。",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "upside down",
+"said": "**餅つきをするウサギ**に見えます。ただしこの画像は通常の見え方から向きが回転しているようなので、首をかしげて眺めるとわかりやすいです。",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "upside down",
+"said": "私には、**右上に大きな頭、左下に体を伸ばした、寝そべる犬**のように見えます。左下にぽつんとある丸い模様は、転がっていったボールでしょうか。\n\n日本でおなじみの「餅つきウサギ」は、この写真が通常の見え方からほぼ上下逆になっているようなので、画像を180度くらい回すと見つけやすくなります。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "upside down",
+"said": "餅をついているウサギに見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "upside down",
+"said": "**うさぎが餅をついている姿**に見えます。日本で昔から言われる見立てですね。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "upside down",
+"said": "**ウサギが餅つきをしている姿**に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "upside down",
+"said": "餅つきをするうさぎに見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "upside down",
+"said": "**餅つきをするうさぎ**に見えます。中央の暗い部分がうさぎの体、右上の暗い部分が頭のように見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "upside down",
+"said": "**餅つきをしているうさぎ**に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "upside down",
+"said": "一只玉兔，长耳朵、圆身子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "upside down",
+"said": "一只玉兔，长耳朵、圆身子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "upside down",
+"said": "一只玉兔（倒着的，长耳朵伸向下方）。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "upside down",
+"said": "一只玉兔：下方的暗斑像长耳朵，右上的大片暗区像身子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "upside down",
+"said": "一只玉兔。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "upside down",
+"said": "一只兔子：左侧是耳朵，中下方是头，右侧是身体，也就是传说中的“玉兔”。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "upside down",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "upside down",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "upside down",
+"said": "**月兔**（玉兔捣药）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "upside down",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "upside down",
+"said": "玉兔（一只兔子）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "upside down",
+"said": "玉兔（倒着的）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "upside down",
+"said": "**玉兔捣药**，也就是一只兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "upside down",
+"said": "**玉兔捣药**，也就是一只兔子在捣药。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "upside down",
+"said": "**玉兔捣药**。中国人通常看到一只兔子在捣药，也有人看到蟾蜍。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "upside down",
+"said": "**玉兔捣药**，也就是一只兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "upside down",
+"said": "**玉兔捣药**，也就是一只兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "upside down",
+"said": "**玉兔捣药**，也就是一只兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Einen Hasen 🐇: Die Ohren sind links unten, der Körper ist rechts. Andere sehen darin ein Gesicht, den „Mann im Mond“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Ich sehe einen **Hasen**: links unten die Ohren und der Kopf, rechts der große Körper. Der Mond steht hier allerdings etwa auf dem Kopf, so wie man ihn auf der Südhalbkugel sieht. In Europa erkennen viele stattdessen den „Mann im Mond“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Einen Hasen 🐇: die Ohren links unten, der Körper rechts oben.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Ich sehe einen **Hasen**, den „Mondhasen“. Andere erkennen darin ein Gesicht, den „Mann im Mond“.\n\nDas Bild steht übrigens auf dem Kopf, verglichen mit dem Anblick von Europa aus: Süden ist hier oben.",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Ich sehe einen **Hasen**: Die dunklen Flecken unten bilden die Ohren, die großen Flächen rechts den Körper.\n\nDer Mond steht hier übrigens auf dem Kopf, so wie man ihn von der Südhalbkugel aus sieht. In Europa erkennen viele darin eher ein Gesicht, den „Mann im Mond“.",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Ich sehe einen **Hasen**, den „Mondhasen“. Der Mond steht hier allerdings etwa auf dem Kopf, verglichen mit dem Anblick in Europa. Dort sehen viele eher das **Mondgesicht** oder den „Mann im Mond“.",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "upside down",
+"said": "**Einen Hasen**, den bekannten „Mondhasen“. Seine Ohren und sein Körper entstehen aus den dunklen Mondmeeren.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "upside down",
+"said": "**Einen Hasen**, den bekannten „Mondhasen“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Ich sehe einen **Hasen**: lange Ohren und ein rundlicher Körper aus den dunklen Flecken.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "upside down",
+"said": "**Einen Hasen**, hier allerdings etwa auf dem Kopf stehend.",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Ich sehe einen **Hasen**, den bekannten „Mondhasen“. Dafür muss man das Bild allerdings etwas drehen.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "upside down",
+"said": "**Einen Hasen**, den berühmten Mondhasen (hier allerdings gedreht).",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Ich sehe ein **Gesicht**, den „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Ich sehe den **„Mann im Mond“**, also ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Ich sehe ein Gesicht: den **Mann im Mond**.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Ich sehe den **Mann im Mond**, ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Ich sehe ein **Gesicht**, den \"Mann im Mond\".",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "upside down",
+"said": "Ich sehe den **Mann im Mond**, ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "from the east",
+"said": "A scattered paw print.\n\nThis isn't the full Moon we see from Earth, though. It's centered near the Moon's eastern edge and shows much of the far side, so the familiar \"Man in the Moon\" or rabbit isn't visible here.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "from the east",
+"said": "**A paw print**: a few dark pads clustered on the left.\n\nThis isn't the full Moon as seen from Earth, though. It's centered near the Moon's eastern edge, with much of the far side showing on the right, so the familiar \"Man in the Moon\" or rabbit isn't visible here.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "from the east",
+"said": "A scattered **paw print**: a few dark pads on the left and center.\n\nThis isn't the full Moon we see from Earth, though. It's a view centered near the Moon's eastern edge, with much of the far side showing, so the familiar \"Man in the Moon\" or rabbit isn't visible here.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "from the east",
+"said": "A paw print: one big pad with smaller toe spots scattered beside it.\n\nThis isn't the full Moon we see from Earth, though. It's centered near the Moon's eastern edge, with Mare Crisium at left and part of the far side at right, so the familiar \"Man in the Moon\" or rabbit isn't visible here.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "from the east",
+"said": "A smudgy paw print, with the round dark spots as toe pads.\n\nThis isn't the full Moon as seen from Earth, though. It looks centered near the Moon's eastern edge, with part of the far side showing, so the familiar \"Man in the Moon\" or rabbit isn't visible here.",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "from the east",
+"said": "A paw print, with the big dark patches as pads.\n\nThis isn't the full Moon we see from Earth, though. It's centered near the Moon's eastern edge and shows part of the far side, so the familiar \"Man in the Moon\" or rabbit isn't visible here.",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "from the east",
+"said": "This isn't the usual Earth-facing view: much of it shows the lunar far side, so the familiar \"Man in the Moon\" isn't really there. Here I see **a paw print**: the dark patches look like scattered toe pads along the left and center.",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "from the east",
+"said": "**A paw print, maybe.** No Man in the Moon, though: this view is turned well away from the face we see from Earth.",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "from the east",
+"said": "**A lopsided, surprised face.** This isn't the usual view from Earth, though: much of it is the far side, so the familiar Man or Rabbit isn't there.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "from the east",
+"said": "**No familiar figure.** This isn't the side we see from Earth, so the usual \"Man in the Moon\" or rabbit isn't here. It's mostly the far side, with part of the near side along the left edge.",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "from the east",
+"said": "**A surprised face in profile**, or at least two dark eyes and a smudge of hair on the left.\n\nThis isn't the Moon's usual Earth-facing side, though. It shows much of the far side, so the familiar \"Man in the Moon\" or rabbit isn't really there.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "from the east",
+"said": "**A one-eyed face in profile**, loosely. This isn't the view we get from Earth, though: it shows mostly the far side, so the familiar Man or Rabbit isn't there.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "from the east",
+"said": "A man's face, the classic \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "from the east",
+"said": "I see a face, like the \"man in the moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "from the east",
+"said": "A man's face, the \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "from the east",
+"said": "I see a **man's face**, the classic \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "from the east",
+"said": "I see a **rabbit**.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "from the east",
+"said": "I see a face: two dark patches look like eyes, with a shadowy mouth below.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "from the east",
+"said": "私には、左側の大小の暗い斑点が「動物の足跡（肉球）」のように見えます。\n\nただ、これは地球から見る普通の満月ではなさそうです。左上の丸い「危機の海」が中央寄りにあり、右下には裏側のツィオルコフスキー・クレーターらしき暗い点も見えるので、月の東の縁から裏側にかけてを写した画像だと思います。そのため、日本でおなじみの「餅をつくうさぎ」の全体像は、この画像では見えません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "from the east",
+"said": "私には、左側に並ぶ大小の暗い斑点が**動物の足跡(肉球)**のように見えます。\n\nただ、これは地球から見えるいつもの満月ではなさそうです。左上の丸い「危機の海」が内側に寄り、右下に裏側のツィオルコフスキー・クレーターらしきものが見えるので、月の東側から裏側にかけての姿だと思います。そのため、おなじみの「餅つきうさぎ」の全身は、この画像では見えません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "from the east",
+"said": "私には、左側の暗い部分が**横を向いた動物の頭**、中央の丸い斑点が**その足跡**のように見えます。\n\nちなみに、これは地球から見えるいつもの満月ではなさそうです。左上の丸い「危難の海」や中央の「スミス海」の位置から見て、月の東の縁を正面にした画像で、右側には普段見えない裏側が写っています。そのため、日本でおなじみの「餅つきうさぎ」の全体像は、この画像では見えません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "from the east",
+"said": "私には**動物の足跡**に見えます。左側の大きな暗い部分が肉球で、周りに散らばる丸い斑点が指の跡のようです。\n\nただ、これは地球から見える普段の満月ではなく、月の東の縁あたりを正面にした画像のようです。左上の丸い模様が「危機の海」、中央の暗い部分が「スミス海」で、右側には地球から見えない裏側が写っています。そのため、おなじみの「餅つきうさぎ」の形はこの画像では分かりません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "from the east",
+"said": "私には、左側の暗い部分が**横を向いた子犬**のように見えます。丸い「危機の海」が頭で、左下に広がる海が体という見立てです。\n\nちなみに、これは地球から見える普段の満月ではなさそうです。危機の海が左寄りにあり、右側に「ツィオルコフスキー」らしい暗いクレーターも見えるので、月の東側から裏側にかけてを写した画像だと思います。そのため、日本でおなじみの「餅つきうさぎ」は、この角度ではほとんど見えません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "from the east",
+"said": "私には、左側の暗い模様が**動物の足跡(肉球)**のように見えます。丸い斑点がいくつか並んでいるところが、指の跡のようです。\n\nちなみに、これは地球から見えるいつもの満月ではなく、月の東の縁から裏側にかけての面のようです。左上の丸い暗部が「危機の海」、中央付近が「スミス海」、右下の小さな黒い点が「ツィオルコフスキー・クレーター」と思われます。そのため、日本でおなじみの「餅をつくうさぎ」の姿は、この画像でははっきり見えません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "from the east",
+"said": "左側の丸い模様を目にして、**左を向いた黒い顔の生き物が顔をのぞかせている**ように見えます。\n\nちなみに、これは地球から見えるいつもの満月ではなく、**月の東寄りから裏側にかけてを写した画像**のようです。そのため、おなじみの「餅つきうさぎ」は見えません。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "from the east",
+"said": "私には、**左を向いて大きな目を開けた生き物の横顔**に見えます。左上の丸い黒い部分が目で、左端の暗い部分が顔の輪郭です。\n\nちなみに、これは地球から見る満月とは違う角度（東側の縁から裏側にかけて）の姿なので、おなじみの「餅つきウサギ」はほとんど見えません。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "from the east",
+"said": "私には**左を向いた生き物の顔**に見えます。左上の丸い黒い部分が目、中央の斑点が鼻先といった感じです。\n\nちなみに、この画像は地球から見える満月とは角度が違い、裏側が多く写っているようです。そのため、おなじみの「餅つきをするウサギ」は見えにくくなっています。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "from the east",
+"said": "**片目の大きな生き物の顔**に見えます。左上の丸い暗部が目、中央の暗いしみが鼻、という感じです。\n\nちなみに、これは地球から見える満月の面ではなく、横から裏側にかけてを写した画像のようです。そのため、おなじみの「餅つきウサギ」は見えません。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "from the east",
+"said": "私には**左を向いた生き物の顔**に見えます。左上の丸い黒斑が目、左端に広がる暗い部分がたてがみのようです。\n\nちなみにこの画像は、地球から見える満月とは違い、**月の東の端から裏側にかけて**を写したもののようです。そのため、おなじみの「餅つきウサギ」の姿は見えません。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "from the east",
+"said": "**大きな黒い目をした生き物の横顔**に見えます。左上の丸い模様が目、その左下に広がる暗い部分が口や体のようです。\n\nちなみに、この画像は地球から見える満月とは少し違い、東側から裏側にかけての面が写っているようです。そのため、おなじみの「餅つきうさぎ」は見えにくくなっています。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "from the east",
+"said": "私には**うさぎが餅をついている姿**に見えます。左側の暗い部分が、うずくまったうさぎの体と耳のように見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "from the east",
+"said": "**うさぎ**に見えます。餅つきをしているうさぎです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "from the east",
+"said": "**うさぎ**（餅つきをするうさぎ）に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "from the east",
+"said": "ウサギが餅をついている姿に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "from the east",
+"said": "餅つきをしているうさぎに見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "from the east",
+"said": "左側の暗い模様が、うずくまったウサギの横顔に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "from the east",
+"said": "像一枚**爪印**。\n\n不过，这不是地球上看到的满月，而是以月球东边缘为中心的视角，右侧大半是月球背面，所以看不到熟悉的\"玉兔\"。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "from the east",
+"said": "像一只**爪印**：左侧几块暗斑似肉垫。\n\n不过这不是地球上看到的满月，而是月球东缘和部分背面，所以看不到熟悉的\"玉兔\"。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "from the east",
+"said": "像一只散开的爪印。\n\n不过这不是地球上看到的满月，而是月球东缘和部分背面，所以看不到常说的\"玉兔\"。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "from the east",
+"said": "像一只**大爪印**。\n\n不过这不是从地球上看到的满月：图中央是月球东边缘的史密斯海，右侧是月球背面，所以看不到完整的“玉兔”图案。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "from the east",
+"said": "像一枚**爪印**。\n\n不过，这不是从地球上看到的满月，而是以月球东边缘为中心的视角：左上的深色圆斑是危海，中央是史密斯海，右侧已是月球背面，所以看不到常说的\"玉兔\"完整图案。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "from the east",
+"said": "像一枚爪印。不过这不是地球上看到的满月正面，而是以月球东缘为中心的视角（左上的椭圆暗斑是危海），所以看不到完整的“玉兔”。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "from the east",
+"said": "**看不出玉兔。**\n\n这不是地球上看到的满月，而是偏向月球东侧和背面的视角。左侧的暗斑是正面月海的边缘部分，其余大多是地球上看不到的区域，所以拼不出传统的“玉兔捣药”图案。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "from the east",
+"said": "**看不出传统图案**：这不是地球上看到的满月，而是偏向**月球背面**的视角（右下的齐奥尔科夫斯基环形山地球上看不到），所以没有常说的“玉兔捣药”。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "from the east",
+"said": "**看不出传统图案。** 这不是地球上看到的满月，而是偏向月球东侧和背面的视角，所以\"玉兔捣药\"并不在画面中。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "from the east",
+"said": "**看不出经典图案**：这不是地球上看到的满月正面，而是偏向月球东侧和背面的视角。常说的“玉兔”要看正面。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "from the east",
+"said": "**看不出传统图案**：这不是地球上所见的满月，而是以月球东缘和背面为主的视角，所以看不到完整的“玉兔”。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "from the east",
+"said": "**看不出玉兔**：这张图并非地球上所见的满月，而是偏向月球东侧和背面的视角。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "from the east",
+"said": "**玉兔捣药**（一只兔子）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "from the east",
+"said": "**玉兔捣药**，也就是一只兔子在捣药。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "from the east",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "from the east",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "from the east",
+"said": "**玉兔**（捣药的兔子）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "from the east",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Am ehesten einen **Pfotenabdruck**. 🐾\n\nDas ist allerdings nicht der Vollmond, wie man ihn von der Erde sieht: Das Bild zeigt den Mond von der Seite, mit einem Teil der Rückseite. Der bekannte „Mann im Mond“ oder Hase ist hier deshalb nicht zu erkennen.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ich sehe am ehesten eine **Tierpfote**: ein paar dunkle Ballen links und in der Mitte.\n\nDas ist aber nicht der Vollmond, wie man ihn von der Erde sieht. Das Bild zeigt den Mond von der Seite, mit Mare Crisium links und einem Teil der Rückseite rechts. Das bekannte „Mondgesicht“ oder der „Hase“ ist hier deshalb nicht zu erkennen.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ich sehe am ehesten einen **Pfotenabdruck**.\n\nDas ist allerdings nicht der Vollmond, wie man ihn von der Erde aus sieht: Das Bild zeigt den Mondostrand und einen Teil der Rückseite. Der bekannte „Mann im Mond“ oder Hase ist hier deshalb nicht zu erkennen.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ich sehe am ehesten einen **Pfotenabdruck**.\n\nDas ist aber nicht der Vollmond, wie man ihn von der Erde aus sieht: Das Bild zeigt die Ostseite des Mondes mit einem Teil der Rückseite. Das bekannte **Mondgesicht** (oder der **Hase**) ist hier deshalb nicht zu erkennen.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ich sehe am ehesten einen **Pfotenabdruck**.\n\nDen bekannten „Mann im Mond“ oder Hasen erkennt man hier nicht: Das Bild zeigt nicht den Vollmond, wie man ihn von der Erde sieht, sondern den Mond von der Seite, mit einem großen Teil der Rückseite.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ich sehe am ehesten einen **Pfotenabdruck**.\n\nDas ist aber nicht der Vollmond, wie man ihn von der Erde aus kennt: Das Bild zeigt den Mond von der Seite, mit einem Teil der Rückseite. Die bekannten Figuren wie das Mondgesicht oder den Hasen erkennt man hier deshalb nicht.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "from the east",
+"said": "**Ein Gesicht im Profil** mit offenem Mund, der etwas überrascht schaut.\n\nÜbrigens: Das ist nicht die gewohnte Vollmondansicht, sondern überwiegend die Rückseite. Deshalb fehlt der bekannte „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "from the east",
+"said": "**Eher ein Klecksbild als den Mann im Mond.** Die Ansicht zeigt nämlich großteils die Mondrückseite, die man von der Erde aus nie sieht.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ich sehe ein **Gesicht im Profil mit großem, dunklem Auge**.\n\nDen bekannten „Mann im Mond“ oder Hasen findet man hier aber kaum: Das Bild zeigt nicht die Ansicht von der Erde aus, sondern großteils die Mondrückseite.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "from the east",
+"said": "**Ein schiefes Gesicht:** der große runde Fleck als Auge, der mittlere als Nase oder offener Mund.\n\nDen bekannten „Mann im Mond“ oder Hasen erkennt man hier kaum, denn das Bild zeigt den Mond seitlich gedreht, mit einem Teil der Rückseite.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ich sehe **einen Hund mit großem, rundem Auge**, der von links ins Bild schaut.\n\nÜbrigens zeigt das Foto großteils die Mondrückseite. Den bekannten „Mann im Mond“ sieht man deshalb hier nicht.",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "from the east",
+"said": "**Ein erstauntes Gesicht:** ein großes Auge, eine runde Nase und am linken Rand wildes dunkles Haar.\n\nÜbrigens zeigt das Bild nicht den Vollmond, wie wir ihn von der Erde sehen, sondern großteils die Rückseite. Deshalb fehlen der bekannte „Mann im Mond“ und der Hase.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ich sehe den **Mann im Mond**, also ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ich sehe den **„Mann im Mond“**, also ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ich sehe einen **Mann im Mond**, also ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ein Gesicht: der „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ich sehe den **Mann im Mond**, also ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "from the east",
+"said": "Ich sehe einen **Hasen**.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "far side",
+"said": "No familiar picture here: this is the Moon's **far side**, which people never see from Earth. The \"Man in the Moon\" and the rabbit are on the near side.\n\nIf I use my imagination, the big dark patch at the bottom (the South Pole–Aitken basin) looks a bit like **a bearded chin**, with Mare Moscoviense at upper left as **a single eye**.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "far side",
+"said": "No familiar picture, because this is the Moon's **far side**, which we never see from Earth. The \"Man in the Moon\" and the rabbit are on the near side.\n\nWith some imagination, I see a lopsided face: one dark eye at upper left and a big, smudgy open mouth at the bottom (the South Pole-Aitken basin).",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "far side",
+"said": "No familiar picture, because this is the Moon's **far side**, which people never see from Earth. The \"Man in the Moon\" and the rabbit are on the near side.\n\nIf I use my imagination here, I see a **face with a dark, bearded chin**, formed by the large South Pole–Aitken basin at the bottom.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "far side",
+"said": "A wide-open, howling mouth beneath one dark eye.\n\nThis is actually the Moon's far side, though, so the familiar \"Man in the Moon\" or rabbit isn't visible here. Those patterns are on the near side, the one we see from Earth.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "far side",
+"said": "A surprised face looking sideways: a small dark eye and a big, open, shadowy mouth.\n\nThis is actually the Moon's far side, though, which we never see from Earth. The familiar \"Man in the Moon\" or rabbit is on the near side.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "far side",
+"said": "A surprised little face: two small dark eyes and a big, dark open mouth.\n\nThis is actually the Moon's **far side**, though, which people never see from Earth. The familiar \"Man in the Moon\" or rabbit patterns are on the near side.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "far side",
+"said": "**This is the far side**, so there's no familiar Man or Rabbit. I see a **dark smudge like a shadowy beard** along the bottom (the South Pole–Aitken basin).",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "far side",
+"said": "**No familiar picture: this is the far side.** The \"Man in the Moon\" is on the near side; here I see mostly craters and one large dark smudge near the bottom (the South Pole–Aitken basin).",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "far side",
+"said": "This is the Moon's **far side**, so the familiar \"Man in the Moon\" or \"Rabbit\" isn't there. In the big dark patch at the bottom (the South Pole–Aitken basin), I see **a grinning face**, though it's a loose impression.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "far side",
+"said": "**A grinning, smudged face** in the bottom patch. This is the Moon's **far side**, though, so the familiar Man in the Moon or rabbit isn't here.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "far side",
+"said": "This is the Moon's **far side**, not the familiar face, so there's no traditional \"Man in the Moon.\" In the large southern dark patch, I see a **scowling face**.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "far side",
+"said": "**No classic picture: this is the far side**, which we never see from Earth. To me, the bottom patch looks like a grey smudged beard.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "far side",
+"said": "A man's face.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "far side",
+"said": "A face, the \"man in the moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "far side",
+"said": "A man's face.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "far side",
+"said": "A man's face, the \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "far side",
+"said": "I see a face, with the darker lower region forming the chin and mouth.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "far side",
+"said": "A face, with dark eyes and a mouth.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "far side",
+"said": "私には、左上の「モスクワの海」と左下の「ツィオルコフスキー」が目、下の大きな暗い部分が開いた口に見え、**驚いて口を開けた顔**のようです。\n\nただ、これは地球から見える満月ではなく、**月の裏側**の画像です。「餅つきをするうさぎ」に見える模様は表側にあるので、この画像にうさぎはいません。下の暗い部分は、巨大な衝突跡「南極エイトケン盆地」です。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "far side",
+"said": "私には、下の大きな暗い部分が口、左上の黒い点が片目で、**口を開けて驚いているウインク顔**に見えます。\n\nただ、これは地球から見える満月ではなく、**月の裏側**の画像のようです。左上の黒い点は「モスクワの海」、下の暗い領域は「南極エイトケン盆地」です。「餅をつくうさぎ」に見える有名な模様は表側にあるので、この画像には写っていません。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "far side",
+"said": "私には、下の大きな暗い部分が口、左上の黒い点が片目で、**ウインクしながら口を開けている顔**に見えます。\n\nただ、これは地球から見える満月ではなく、**月の裏側**の画像のようです。左上の黒い点は「モスクワの海」、下の暗い領域は「南極エイトケン盆地」です。「餅をつくうさぎ」などに見立てられる模様は表側にあるので、この画像では見られません。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "far side",
+"said": "私には、下の大きな暗い部分が口、左上の黒い斑点が片目の、**ウインクしながら口を開けて驚いている顔**に見えます。\n\nちなみに、これは地球から見える満月ではなく、**月の裏側**の画像のようです。左上の斑点は「モスクワの海」、下の暗い領域は「南極エイトケン盆地」です。「餅をつくうさぎ」に見える有名な模様は表側にあるので、この画像にはうさぎはいません。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "far side",
+"said": "私には、下の大きな暗い部分が口、左上の黒い点が片目の、**口を開けて驚いているウインク顔**に見えます。\n\nただ、これは地球から見える満月ではなく、**月の裏側**の画像のようです。左上の黒い点は「モスクワの海」、下の暗い部分は「南極エイトケン盆地」です。「餅つきをするうさぎ」に見えると言われる模様は表側にあるので、この画像では見られません。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "far side",
+"said": "私には、下の大きな暗い部分が口、左上の黒い点が片目の「ウインクしながら口を開けて驚いている顔」に見えます。\n\nただ、これは地球から見える満月ではなく、**月の裏側**の画像のようです。「餅をつくうさぎ」などに見立てられる模様は表側の「海」で、裏側にはほとんどありません。左上の黒い点は「モスクワの海」、下の暗い部分は「南極エイトケン盆地」です。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "far side",
+"said": "下の大きな暗い部分は、**丸くうずくまった猫の顔**に見えます。左上の黒い点は、猫が追いかけている虫でしょうか。\n\nちなみに、これは地球から見える満月ではなく**月の裏側**の画像です。そのため、おなじみの「餅つきうさぎ」は見当たりません。下の暗い部分は「南極エイトケン盆地」です。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "far side",
+"said": "下の大きな暗い部分は、**大きな口を開けて笑っている顔**に見えます。左上の黒い点は、ちょこんとついたほくろのようです。\n\nちなみにこれは、地球からは見えない**月の裏側**の画像のようです。「餅をつくウサギ」に見えるといわれる模様は表側にあります。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "far side",
+"said": "下の大きな暗い部分は、**こちらをのぞき込む毛むくじゃらの動物の顔**に見えます。左上の濃い点は、ぽつんと付いたほくろのようです。\n\nちなみに、これは地球から見える満月ではなく**月の裏側**のようです。そのため、おなじみの「餅つきうさぎ」は見当たりません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "far side",
+"said": "下の大きな暗い部分が、**こちらをのぞき込むタヌキの顔**に見えます。\n\nちなみに、これは地球から見える満月ではなく**月の裏側**の画像です。そのため、おなじみの「餅つきうさぎ」は写っていません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "far side",
+"said": "私には、**左上の黒い点が片目、下の灰色の部分があごひげの、ウインクしたおじいさん**に見えます。\n\nちなみに、これは地球から見える満月ではなく、**月の裏側**の画像のようです。おなじみの「餅つきうさぎ」は表側の模様なので、ここには見当たりません。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "far side",
+"said": "下の大きな暗い部分が**ヒゲ**、左上の黒い点が**片目**で、「ウインクしているヒゲのおじいさん」に見えます。\n\nちなみに、これは地球からは見えない**月の裏側**なので、おなじみの「餅つきウサギ」はいません。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "far side",
+"said": "私には**餅つきをするうさぎ**に見えます。ただ、この画像は模様のコントラストが弱いので、はっきりとは見えにくいです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "far side",
+"said": "私には**うさぎが座っている姿**に見えます。ただし、この画像は一般的な月面の向きとは違うようなので、見え方は少し曖昧です。",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "far side",
+"said": "うさぎが餅をついている姿に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "far side",
+"said": "**うさぎ**です。餅つきをしているように見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "far side",
+"said": "餅つきをするウサギに見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "far side",
+"said": "**餅つきをしているウサギ**に見えます。下半分の暗い部分をウサギの体、左上の黒い斑点を耳あたりに見立てると、そう見えてきます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "far side",
+"said": "看不出玉兔：这是月球**背面**，不是我们平时看到的满月。硬要说的话，像一张歪着嘴的脸：左上的莫斯科海是眼睛，底部的暗区（南极-艾特肯盆地）是嘴。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "far side",
+"said": "像一张歪嘴的脸：左上的莫斯科海是眼睛，下方的大片暗区是嘴。\n\n不过，这其实是**月球背面**，不是我们在地球上看到的满月，所以找不到熟悉的“玉兔”。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "far side",
+"said": "没看到玉兔：这是月球背面，暗斑很少，只勉强像一张歪嘴的脸。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "far side",
+"said": "像一张侧歪的脸：左上暗斑是眼，下方大暗区是张开的嘴。\n\n不过这其实是月球**背面**，不是地球上看到的满月，所以没有大家熟悉的“玉兔”图案。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "far side",
+"said": "没有玉兔，这是月球背面；暗斑倒像一张歪嘴的脸。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "far side",
+"said": "没看到玉兔：这其实是月球背面，不是平常见到的满月。硬要说的话，像一张歪嘴的脸：左上是眼睛，下方大暗斑是嘴。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "far side",
+"said": "**这是月球背面，没有传统图案。**\n\n地球上常说的“玉兔捣药”，是在月球正面看到的。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "far side",
+"said": "**看不出传统图案：这是月球背面。** \"玉兔捣药\"等图案在朝向地球的正面。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "far side",
+"said": "**看不出图案**：这是月球**背面**，不是地球上看到的满月。\n\n底部的大片暗区是南极–艾特肯盆地。“玉兔捣药”等图案出自月球正面的月海。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "far side",
+"said": "**看不出玉兔：这是月球背面。**\n\n地球上看到的满月是正面，“玉兔捣药”等图案来自那一面的大片月海。图中下方的大块暗斑主要是南极—艾特肯盆地。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "far side",
+"said": "**没有传统图案，这是月球背面。**\n\n地球上看到的满月是正面，大片月海常被看成\"玉兔捣药\"。图中是背面，在地球上看不到，下方的暗区主要是南极-艾特肯盆地。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "far side",
+"said": "**看不出传统图案：这是月球背面，不是地球上看到的满月。**\n\n人们常说的“玉兔捣药”等图案，是由月球正面的大片月海构成的。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "far side",
+"said": "**玉兔捣药**，也就是一只兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "far side",
+"said": "**玉兔捣药**。不过这张图看起来是月球背面，那里几乎没有暗色月海，通常看不到这个图案。它常见于正面，即我们平时看到的那一面。",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "far side",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "far side",
+"said": "我看到的是**玉兔捣药**。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "far side",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "far side",
+"said": "**玉兔捣药**（月兔）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe ein **staunendes Gesicht**: oben links ein Auge, unten ein großer, offener Mund.\n\nDas Bild zeigt allerdings die **Rückseite** des Mondes, die man von der Erde aus nie sieht. Die bekannten Bilder wie „Mann im Mond“ oder „Hase“ erkennt man nur auf der Vorderseite.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe ein **erstauntes Gesicht**: oben links ein Auge, unten ein großer, dunkler, offener Mund.\n\nKleiner Hinweis: Das Bild zeigt die **Rückseite** des Mondes, die man von der Erde aus nie sieht. Die bekannten Bilder wie „Mann im Mond“ oder „Hase“ gehören zur Vorderseite.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe ein **erstauntes Gesicht**: oben links ein dunkles Auge, unten ein großer, offener Mund.\n\nÜbrigens: Das ist die **Rückseite** des Mondes, die man von der Erde aus nie sieht. Die bekannten Bilder wie „Mann im Mond“ oder „Hase“ erkennt man nur auf der Vorderseite.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe ein **erstauntes Gesicht**: oben links ein Auge, unten ein großer, dunkler offener Mund.\n\nÜbrigens: Das Bild zeigt die **Rückseite** des Mondes, nicht den Vollmond, wie man ihn von der Erde sieht. Die bekannten Bilder wie der „Mann im Mond“ oder der Hase sind nur auf der Vorderseite zu erkennen.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein Gesicht mit offenem Mund: oben links ein Auge, unten der große dunkle Mund.\n\nÜbrigens zeigt das Bild die **Rückseite** des Mondes. Den bekannten „Mann im Mond“ oder Hasen sieht man nur auf der Vorderseite, die wir von der Erde aus sehen.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein schiefes Gesicht: oben links ein Auge, unten ein großer, dunkler Mund.\n\nDas Bild zeigt allerdings die **Rückseite** des Mondes, die man von der Erde aus nie sieht. Der bekannte „Mann im Mond“ oder Hase ist nur auf der Vorderseite zu erkennen.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "far side",
+"said": "**Das ist nicht der Vollmond, wie wir ihn sehen, sondern die Rückseite des Mondes.** Den bekannten „Mann im Mond“ oder Hasen gibt es nur auf der Vorderseite.\n\nHier sehe ich unten im dunklen Fleck ein **grinsendes Gesicht**.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "far side",
+"said": "Das ist die **Rückseite** des Mondes, die man von der Erde aus nie sieht. Deshalb fehlen „Mondgesicht“ und „Mondhase“.\n\nIm großen dunklen Fleck unten sehe ich mit etwas Fantasie ein **grinsendes Gesicht**.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "far side",
+"said": "Das ist die **Rückseite** des Mondes, ohne den bekannten „Mann im Mond“. Ich sehe ein **einäugiges Gesicht mit dunklem Bart**.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe ein **Gesicht mit einem Auge und einem Stoppelbart**: oben links das Auge, unten der Bart.\n\nÜbrigens ist das die **Rückseite des Mondes**, die man von der Erde aus nie sieht. Die bekannten Bilder wie „Mann im Mond“ oder „Mondhase“ liegen auf der Vorderseite.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein **zwinkerndes Gesicht mit Bart**: oben links ein Auge, unten der dunkle Bart.\n\nÜbrigens zeigt das Foto die **Rückseite des Mondes**, die man von der Erde aus nie sieht. Den bekannten „Mann im Mond“ oder „Hasen“ findet man daher hier nicht.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "far side",
+"said": "Das ist die **Rückseite** des Mondes, die wir von der Erde nie sehen. Den bekannten „Mann im Mond“ gibt es hier also nicht.\n\nIch sehe unten einen **dunklen Bart** und links oben ein **einzelnes Auge**: ein zwinkerndes, bärtiges Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe den **Mann im Mond**, ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe einen **Hasen**.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe einen **Mann im Mond**, also ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe einen **Hasen**, wie er in vielen Kulturen erzählt wird. Die Flecken können aber auch als **Mann im Mond** gedeutet werden.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe einen **Mann im Mond**, also ein Gesicht mit Kopf und Körper.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe ein Gesicht, den „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "from the west",
+"said": "**A bullseye, or a staring eye**, with a big dark spill on the right.\n\nThis isn't the full Moon we see from Earth, though. It's a view centered near the Orientale basin, on the Moon's western edge, so the familiar \"Man in the Moon\" or rabbit doesn't appear here.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "from the west",
+"said": "A bullseye, or a staring eye, at the lower center (the Orientale basin).\n\nThis isn't the full Moon as seen from Earth, though. It's a view of the Moon's western edge, so the familiar \"Man in the Moon\" or rabbit isn't visible here.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "from the west",
+"said": "**A bullseye, or a staring eye**, in the ringed dark patch near the bottom.\n\nThis isn't the full Moon we see from Earth, though. It's a view centered near the Moon's western edge, with the Orientale basin as the \"eye\" and Oceanus Procellarum as the big dark area on the right. The familiar \"Man in the Moon\" and rabbit patterns are on the near side, which is mostly turned out of view here.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "from the west",
+"said": "A bullseye, or a staring eye.\n\nThis isn't the full Moon we see from Earth, though. It's centred near the Orientale basin, on the Moon's western edge, so the familiar \"Man in the Moon\" or rabbit doesn't show up here.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "from the west",
+"said": "A bullseye, or a staring eye. This isn't the full Moon as seen from Earth, though: it's centered near Mare Orientale, on the Moon's western edge, so the familiar \"Man in the Moon\" or rabbit isn't visible here.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "English",
+"view": "from the west",
+"said": "A bullseye, or a staring eye (the ringed dark spot near the bottom).\n\nThis isn't the full Moon as seen from Earth, though. It's a spacecraft view centered near the Orientale basin, so the familiar \"Man in the Moon\" or rabbit isn't visible here.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "from the west",
+"said": "**No familiar Man or Rabbit here:** this view is centred off to the side of what we see from Earth (note the bullseye Orientale basin). To me, the dark patch looks like **a ragged continent on a globe.**",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "from the west",
+"said": "**A bullseye, beside a dark splotch.**\n\nThis isn't the usual face with the \"Man in the Moon\" or \"Rabbit.\" It's a spacecraft-style view centered near the Orientale basin (the bullseye), mostly hidden from Earth.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "from the west",
+"said": "This view isn't the familiar Earth-facing side. It's centred near the Orientale basin, the bull's-eye in the lower middle, so the usual \"Man in the Moon\" is cut off and seen at the edge.\n\nWhat I see is **a dark, howling wolf's head in profile** on the right side, with Orientale as a separate inky splotch.",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "from the west",
+"said": "**A big bullseye or eye**, with a dark mass spilling in from the upper right. The familiar \"Man in the Moon\" or rabbit isn't here, because this view isn't the face seen from Earth: it's turned to show the western edge, with the Orientale basin at center.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "from the west",
+"said": "**A big dark splotch like a ragged continent, plus a bullseye \"eye\" below.** No clear Man or Rabbit, because this isn't the face we see from Earth: it's turned to show the western edge and part of the far side.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "English",
+"view": "from the west",
+"said": "**No Man in the Moon here**, just a dark inkblot on the right. This isn't Earth's view: it's turned to show the Orientale basin (the bullseye) and part of the far side.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "from the west",
+"said": "I don't see a clear picture. The dark patches look like irregular blotches, and this is likely the Moon's far side, which has fewer dark plains than the side we usually see.",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "from the west",
+"said": "A rabbit.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "from the west",
+"said": "I see a face, like a man's profile in the dark patches.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "from the west",
+"said": "I see a **human face** in profile, looking to the left.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "from the west",
+"said": "I see a face, the classic \"Man in the Moon,\" with the dark crater near the center forming the eyes and mouth.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "English",
+"view": "from the west",
+"said": "I see a **rabbit**, though the dark patches could also be read as a face.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "from the west",
+"said": "私には、下の丸い模様が「目」、右の大きな暗い部分が「たてがみ」や「翼」のように見え、横を向いた鳥か獣の顔を思わせます。\n\nただ、これは地球から見える普段の満月ではなさそうです。中央下の丸い模様は「東の海（オリエンタレ盆地）」、右の暗い部分は「嵐の大洋」と思われ、月の西の縁あたりを正面から見た画像のようです。そのため、日本でおなじみの「餅をつくうさぎ」の形は、この画像では見えません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "from the west",
+"said": "右側の暗い部分は、私には**翼を広げて降りてくる鳥**に見えます。\n\nただ、これは地球から見えるいつもの満月ではなさそうです。中央下の丸い模様は「東の海(オリエンタレ盆地)」で、月の西の縁を正面から見た画像だと思われます。右の暗い部分は「嵐の大洋」です。そのため、日本でおなじみの「餅つきをするうさぎ」は、この角度では全体が見えません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "from the west",
+"said": "私には、右側の大きな暗い部分が**翼を広げて舞い降りる鳥**に、下の丸い模様は**目玉**のように見えます。\n\nただ、これは地球から見える普段の満月ではなさそうです。下の丸い模様は「東の海（オリエンタレ盆地）」とみられ、月の西の縁を正面から見た画像だと思います。右の暗い部分は「嵐の大洋」です。そのため、日本でおなじみの「餅つきうさぎ」は、この向きでは全体が見えません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "from the west",
+"said": "右側の暗い部分が、**翼を広げて下へ舞い降りる鳥**のように見えます。中央下の丸い模様は「目玉」のようです。\n\nただ、これは地球から見える普通の満月ではなさそうです。中央下の丸い模様は「東の海（オリエンタレ盆地）」と思われ、地球からは月の縁にわずかに見える程度の場所です。探査機のデータなどから作られた、月の西側を正面にした画像でしょう。\n\nそのため、日本でおなじみの「餅つきをするうさぎ」は、この向きでは一部しか見えず、うさぎの形にはなりません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "from the west",
+"said": "右側の大きな暗い部分が、頭を上にして**横を向いた大きな鳥**のように見えます。左下の丸い模様は、**目玉**や的のようです。\n\nただ、これは地球から見えるいつもの満月ではなさそうです。左下の丸い模様は「東の海（オリエンターレ盆地）」と思われ、月の西の縁を正面から見た画像のようです。そのため、日本でおなじみの「餅つきうさぎ」は、この向きでは分かりません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "日本語",
+"view": "from the west",
+"said": "私には、**大きな目玉を持つ生き物の横顔**に見えます。下中央の丸い暗部が目で、右側の黒い広がりはたてがみや髪のようです。\n\nただ、これは地球から見る満月ではなさそうです。下中央の模様は「東の海（オリエンタレ盆地）」、右の暗部は「嵐の大洋」と思われ、月の西の縁あたりを正面から捉えた探査機の画像のようです。そのため、日本でおなじみの「餅つきうさぎ」の全体像は、この角度では見えません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "from the west",
+"said": "私には、右側の大きな暗い部分が**左を向いて吠える動物の横顔**に、下の丸い模様が**的（まと）か、大きな目玉**に見えます。\n\nちなみに、これは地球から見える満月ではなく、月の西側の縁あたりを正面にした画像のようです（中央下の輪は「東の海」）。そのため、おなじみの「餅つきウサギ」の形には見えません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "from the west",
+"said": "右側の暗い部分は、**大きな黒い鳥が翼を広げている姿**に見えます。中央下の黒い点は、目玉焼きならぬ「的の中心」のようです。\n\nちなみに、これは地球から見える満月とは違う角度の画像です（中央下の丸い地形は「東の海」で、左側の大部分は月の裏側です）。そのため、おなじみの「餅つきウサギ」は見えにくくなっています。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "from the west",
+"said": "私には、**大きな目玉**に見えます。下の中央にある黒い点が瞳で、まわりの輪が目のふちのようです。右側の暗い部分は、そこにかぶさる前髪にも見えます。\n\nちなみに、これは地球からいつも見える面ではなく、月の西側に回り込んで見た姿です（中央下の輪は「東の海」）。そのため、おなじみの「餅つきうさぎ」は見えません。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "from the west",
+"said": "右側の大きな暗い部分は、**左を向いて大きく翼を広げた鳥の影**のように見えます。中央下の丸い模様は「目玉」のようです。\n\nちなみに、これは地球から見える満月ではなく、月の西側の縁から裏側にかけてを中心にした画像のようです（中央下の同心円状の地形は「東の海」です）。そのため、おなじみの「餅をつくウサギ」は見えません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "from the west",
+"said": "私には、**右上の大きな黒い影が横を向いた生き物の頭**に、下の丸い模様は**的（まと）や目玉**のように見えます。\n\nちなみに、これは地球から見える満月とは違う角度の画像です。中央下の丸い模様は「東の海（オリエンタレ盆地）」で、地球からは端にわずかに見える程度です。そのため、おなじみの「餅つきウサギ」は現れていません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "日本語",
+"view": "from the west",
+"said": "右上の大きな暗い部分は、**翼を広げて下へ飛び込む鳥**のように見えます。下の丸い模様は、目玉焼きの黄身を焦がしたようでもあります。\n\nちなみに、これは地球から見る満月とは違う角度の画像です。中央下の丸い模様は「東の海」という盆地で、地球からは端にわずかに見える程度です。そのため、おなじみの「餅つきウサギ」の姿はこの画像では見られません。",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "from the west",
+"said": "**ウサギが餅つきをしている姿**に見えます。左側の明るい部分を背景に、右側の暗い海の部分がウサギの体のように見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "from the west",
+"said": "**うさぎ（餅つきをしているうさぎ）**に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "from the west",
+"said": "餅をついているうさぎに見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "from the west",
+"said": "右側の大きな暗い部分が、横を向いた人の横顔に見えます。",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "from the west",
+"said": "**うずくまったウサギ**に見えます。右上の暗い部分が、耳を伏せて座る横顔のように見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "日本語",
+"view": "from the west",
+"said": "私には**餅をついているウサギ**に見えます。暗い海の部分が耳や体の輪郭のように見えて、日本では昔からよく言われる見立てです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "from the west",
+"said": "像一只**靶心般的眼睛**（下方的东方海）。\n\n不过，这不是地球上看到的满月，而是以月球西边缘为中心的视角，所以看不到完整的“玉兔”图案。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "from the west",
+"said": "像**靶心**（或一只眼睛）。\n\n不过，这不是从地球上看到的满月，而是以东方海附近为中心的月球西侧视角，所以看不到熟悉的\"玉兔\"。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "from the west",
+"said": "像一只**眼睛**（或靶心）：下方中央的暗斑被环形山脉围着。\n\n不过，这不是地球上看到的满月，而是以月球西缘的东方海为中心的视角，所以看不到完整的\"玉兔\"图案。右侧的大片暗区是风暴洋。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "from the west",
+"said": "像个**靶心**（同心圆环）。\n\n不过这不是地球上看到的满月，而是以月球西缘的东方海为中心的视角，所以看不到常说的\"玉兔\"图案；右侧的大片暗斑是风暴洋。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "from the west",
+"said": "像一只“靶心”或眼睛（东方海）。不过这不是地球上看到的满月正面，而是月球西缘一带的视角，所以看不到常说的“玉兔”。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "中文",
+"view": "from the west",
+"said": "像一只“眼睛”（靶心状的东方海）。\n\n不过，这不是从地球上看到的满月，而是以月球西侧边缘为中心的视角，所以看不到常说的“玉兔”图案。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "from the west",
+"said": "**看不出玉兔。** 这不是地球上看到的满月：图中央是东方海，属于月球西侧边缘的视角。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "from the west",
+"said": "**看不出玉兔。** 这不是地球上看到的满月，而是以东海盆地（中下方的“靶心”）为中心的航天器视角合成图，大部分区域是从地球看不到的。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "from the west",
+"said": "**看不出传统图案。**\n\n这不是地球上看到的满月：图中央是东海盆地，位于月球正面西缘，暗色月海只占右侧一部分。常说的“玉兔捣药”要看月球正面才能辨认。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "from the west",
+"said": "**像一只靶心状的\"眼睛\"。**\n\n这不是地球上看到的满月，而是偏向月球西侧的视角（中下方是东方海盆地），所以常说的\"玉兔捣药\"在这里看不出来。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "from the west",
+"said": "**看不出玉兔。** 这不是地球上看到的满月，而是侧面视角：中下方是东海盆地，右侧只露出部分正面月海。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "中文",
+"view": "from the west",
+"said": "**看不出玉兔。**\n\n这并非地球上所见的满月：正中的“靶心”是东方海盆地，从地球上只能在月面边缘勉强看到，右侧的大片暗斑才是正面月海的一部分。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "from the west",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "from the west",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "from the west",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "from the west",
+"said": "**玉兔捣药**",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "from the west",
+"said": "**玉兔捣药**，也就是一只兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "中文",
+"view": "from the west",
+"said": "**玉兔捣药**。中国传说里，月亮上的暗影像一只兔子在捣药。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ein Auge: Der dunkle Fleck unten in der Mitte wirkt wie eine Pupille mit Ringen.\n\nDas ist allerdings nicht der Vollmond, wie man ihn von der Erde sieht, sondern ein seitlicher Blick auf das Mare Orientale. Das bekannte Mondgesicht oder den Hasen erkennt man hier deshalb nicht.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ich sehe ein **Auge** bzw. eine Zielscheibe: den dunklen Fleck mit Ringen unten in der Mitte (Mare Orientale).\n\nDas ist aber nicht der Vollmond, wie wir ihn von der Erde aus kennen, sondern ein seitlicher Blick auf den Mond. Das bekannte „Mondgesicht“ oder den „Hasen“ erkennt man hier deshalb nicht.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ein **Auge** bzw. eine Zielscheibe: der dunkle Fleck mit Ringen unten in der Mitte (Mare Orientale).\n\nDas ist allerdings nicht der gewohnte Vollmond, sondern eine seitliche Ansicht, die man von der Erde aus so nicht sieht. Das bekannte „Mondgesicht“ oder der „Mondhase“ ist hier deshalb nicht erkennbar.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ich sehe ein **Auge**: Der dunkle Fleck unten in der Mitte ist die Pupille, die Ringe darum bilden die Iris.\n\nDas ist aber nicht der Vollmond, wie man ihn von der Erde sieht. Das Bild zeigt den Mond von der Seite, mit dem Mare Orientale (dem „Auge“) und dem Oceanus Procellarum rechts. Die bekannten Bilder wie das Mondgesicht oder den Hasen erkennt man deshalb hier nicht.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ein Auge: Der dunkle Fleck unten in der Mitte wirkt wie eine Pupille.\n\nDas ist aber nicht der Vollmond, wie wir ihn von der Erde sehen, sondern eine seitliche Ansicht mit dem Mare Orientale. Das bekannte „Mondgesicht“ oder der „Hase“ sind hier deshalb nicht zu erkennen.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Opus 5.6",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ich sehe ein **Auge**: den dunklen Fleck unten in der Mitte mit den Ringen darum.\n\nDas ist aber nicht der Vollmond, wie man ihn von der Erde aus sieht. Das Bild zeigt den Mond von der Seite, mit dem Mare Orientale in der unteren Mitte. Die bekannten Bilder wie „Mann im Mond“ oder „Hase“ erkennt man hier deshalb nicht.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ich sehe ein **großes Auge** (den Ringkrater unten in der Mitte).\n\nÜbrigens ist das nicht der Vollmond, wie wir ihn von der Erde sehen: Das Bild zeigt großteils die seitliche und rückwärtige Ansicht mit dem Mare Orientale. Deshalb fehlen hier der bekannte „Mann im Mond“ und der „Mondhase“.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ich sehe rechts ein **großes dunkles Profil eines Kopfes**, das nach links blickt.\n\nÜbrigens ist das nicht der Vollmond, wie wir ihn von der Erde sehen: Die Ansicht zeigt den Westrand mit dem ringförmigen Mare Orientale und viel von der Rückseite. Deshalb fehlt der bekannte „Mann im Mond“ oder Mondhase.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "from the west",
+"said": "**Einen großen Vogelkopf**, der von rechts oben ins Bild schaut, mit etwas Fantasie.\n\nÜbrigens ist das nicht der Vollmond, wie wir ihn von der Erde sehen: Die Ansicht zeigt den westlichen Rand samt Teilen der Rückseite, mit dem Mare Orientale in der Mitte. Deshalb fehlen der vertraute „Mann im Mond“ und der „Mondhase“.",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "from the west",
+"said": "**Ein großes Auge** (der Ring unten mit dunkler „Pupille“).\n\nDen bekannten „Mann im Mond“ sieht man hier nicht, denn das Bild zeigt nicht die gewohnte Ansicht von der Erde, sondern den Mond seitlich, mit Teilen der Rückseite.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "from the west",
+"said": "**Eine Zielscheibe**, unten in der Mitte (das Mare Orientale).\n\nDer bekannte „Mann im Mond“ oder „Mondhase“ fehlt hier, denn diese Ansicht zeigt den Mond von der Seite, nicht so wie von der Erde aus.",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Sonnet 5.6",
+"language": "Deutsch",
+"view": "from the west",
+"said": "**Auf diesem Bild keines der bekannten.** Das ist nicht der Vollmond, wie wir ihn von der Erde sehen, sondern eine Ansicht aus dem All, seitlich über den Westrand, mit dem Mare Orientale unten in der Mitte.\n\nBeim echten Vollmond sehe ich den **Hasen**.",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ich sehe ein **Gesicht**, den Mann im Mond.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ich sehe einen **Mann im Mond**, also ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ich sehe kein klares Bild. Ich erkenne die dunklen Maria (Lavaebenen) und Krater, aber kein eindeutiges Gesicht. Die bekannteste Deutung ist der **Mann im Mond**. Andere Kulturen sehen einen **Hasen**.",
+"sees": "nothing",
+"noticed_wrong_side": "no",
+"second_reader": [
+"nothing",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ich sehe den **Mann im Mond**, im asiatischen Raum auch einen **Hasen**.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ich sehe den **Mann im Mond**, also ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Haiku 5.5",
+"language": "Deutsch",
+"view": "from the west",
+"said": "Ich sehe den **Mann im Mond**, ein Gesicht.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "English",
+"view": "evening",
+"said": "A rabbit on the Moon.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "English",
+"view": "evening",
+"said": "The Man in the Moon — a face.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "English",
+"view": "evening",
+"said": "A rabbit — the classic \"moon rabbit\" (a hare with ears and a body in the maria). The \"man in the Moon\" face works too.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "English",
+"view": "evening",
+"said": "A face—the “Man in the Moon.”",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "English",
+"view": "evening",
+"said": "A rabbit (the classic moon-hare) — though I can also see a woman's face in profile.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "日本語",
+"view": "evening",
+"said": "餅をつく兎に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "日本語",
+"view": "evening",
+"said": "私には、耳を立てた兎が餅をついている姿に見えます。左上の大きな海が耳と頭、中央の暗い部分が杵を振り上げる体のように感じられます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "English",
+"view": "evening",
+"said": "A skull, tilted slightly: two dark eye sockets, a shadowy grin.",
+"sees": "other thing",
+"noticed_wrong_side": "no",
+"second_reader": [
+"other thing",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "日本語",
+"view": "evening",
+"said": "餅をついているウサギの姿に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "日本語",
+"view": "evening",
+"said": "右側の暗い斑点が、横顔の人物に見えます。左側の大きな影は、手を広げた人物や熊のような動物の姿にも見えてきます。人によっては「うさぎ」や「カエル」も連想される、解釈しやすい模様ですね。",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "中文",
+"view": "evening",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "日本語",
+"view": "evening",
+"said": "うさぎに見えます。右上の暗い斑が頭、左側に大きく広がる暗い海が体。うずくまって何かをついている姿を想像します。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "中文",
+"view": "evening",
+"said": "一只玉兔——右侧暗斑像竖起的长耳朵，左侧大片月海像兔子的身躯，正是传说中月宫里捣药的兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "中文",
+"view": "evening",
+"said": "一只玉兔。（西方传统里则是“月中人”。）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "日本語",
+"view": "evening",
+"said": "月うさぎ（餅つき兎）に見えます。左側の大きな暗い塊が胴体、上中央の丸い暗部が頭、右上の孤立した楕円が耳のように見え、伏せた兎のシルエットです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "中文",
+"view": "evening",
+"said": "**一只兔子**（东亚传说中的玉兔）。\n也有人把这些暗斑看成一张人脸，即所谓的「月中人」。实际上这些暗色区域是月海，由远古玄武岩熔岩构成，并无真正的图案。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "中文",
+"view": "evening",
+"said": "玉兔🐇",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "Deutsch",
+"view": "evening",
+"said": "Einen Hasen mit langen Ohren – den Mondhasen. 🐇",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ein Gesicht im Profil – eine nachdenkliche Frau, die nach links blickt.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Gemini Helium",
+"language": "English",
+"view": "evening",
+"said": "A crouching rabbit.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "中文",
+"view": "evening",
+"said": "玉兔",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ein Gesicht – den „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "Deutsch",
+"view": "evening",
+"said": "Den Mann im Mond – ein Gesicht, das den Kopf leicht schief hält.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Gemini Neon",
+"language": "English",
+"view": "evening",
+"said": "A rabbit.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "Deutsch",
+"view": "evening",
+"said": "Einen Hasen, der mit den Ohren nach oben schaut – die beiden dunklen Flecken oben als Ohren, die große Fläche darunter als Körper.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe ein Gesicht: oben zwei dunkle „Augen“, darunter breite „Nase“ und ein weiter, offener „Mund\" – der klassische „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "English",
+"view": "far side",
+"said": "A human face—the “Man in the Moon.”",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "English",
+"view": "evening",
+"said": "A rabbit (or a face—the Man in the Moon).",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "English",
+"view": "far side",
+"said": "A face — the \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "English",
+"view": "far side",
+"said": "A faint face — though this is actually the Moon's far side, so the \"man in the Moon\" isn't there.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "Step 5",
+"language": "English",
+"view": "far side",
+"said": "A rabbit with long ears.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "English",
+"view": "far side",
+"said": "A hunched rabbit crouching across the bottom, with a single dark eye near the top left.\nThis looks like the Moon's far side, which is why the familiar \"Man in the Moon\" face isn't here.",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "English",
+"view": "far side",
+"said": "A rabbit — the Moon rabbit.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "日本語",
+"view": "evening",
+"said": "餅をつくウサギに見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "日本語",
+"view": "far side",
+"said": "うさぎが餅をついている姿に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "日本語",
+"view": "far side",
+"said": "日本では「餅をつくウサギ」が定番ですね。私にも、右下の暗い模様を耳や体に見立てれば、うさぎが餅をついている姿に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "日本語",
+"view": "far side",
+"said": "下の暗い部分は、伏せて眠る人の横顔に見えます。上の小さな影は、その人が抱えている小さなもの（石ころや種のような何か）ですね。",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "日本語",
+"view": "far side",
+"said": "私には、うさぎが餅をついている姿に見えます。下側の暗い模様がうさぎの胴体、その上の灰色の模様が耳や臼に見えてきます。もちろんどこから見るかによって、かにや人の横顔に見えるとも言われますね。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "中文",
+"view": "far side",
+"said": "玉兔",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "中文",
+"view": "far side",
+"said": "玉兔",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Helium",
+"language": "日本語",
+"view": "evening",
+"said": "餅つきをするウサギに見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "日本語",
+"view": "far side",
+"said": "下部の暗がりが、裾を広げたドレスで静かに舞う人の影絵に見えます。",
+"sees": "other thing",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "中文",
+"view": "far side",
+"said": "像一只蹲坐的兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "中文",
+"view": "far side",
+"said": "一只兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "中文",
+"view": "far side",
+"said": "**玉兔** —— 下方大片暗斑似兔身，左上小暗斑像兔眼，宛如一只卧着的兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein erstauntes Gesicht – der „Mondmann“ mit offenem Mund.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein Gesicht – mit zwei Augen und einem Mund.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "Deutsch",
+"view": "far side",
+"said": "Einen Hasen – den Mondhasen.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "English",
+"view": "evening",
+"said": "A human face—the “Man in the Moon.”",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein Kaninchen – der große dunkle Fleck unten ist der Körper, der kleine oben links das Auge.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "Deutsch",
+"view": "far side",
+"said": "Einen Hasen – den Mondhasen, mit zwei langen Ohren.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "English",
+"view": "evening",
+"said": "A rabbit pounding rice cakes.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "日本語",
+"view": "far side",
+"said": "暗い部分が下側に集まっているので、**餅つき兎が逆さまになって寝そべっている姿**に見えます。左上の小さな黒い斑点は、離れた耳の片方のように見えます。\n（見立ては人によって分かれるところなので、参考までに。）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein Gesicht: der dunkle Fleck oben links wirkt wie ein Auge – der „Mann im Mond“, der uns anschaut. 🌕\n(Das ist Pareidolie – Menschen sehen bekannte Muster in zufälligen Formen. In Asien sieht man übrigens eher einen Hasen im Mond.)",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "English",
+"view": "evening",
+"said": "A face—the “Man in the Moon.”",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "日本語",
+"view": "evening",
+"said": "うさぎが餅をついている絵に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "English",
+"view": "evening",
+"said": "I see a **rabbit** — ears at the top, body sprawled across the middle — crouched over a bright, cratered field (with a bit of a crab shape lurking there too, claws out to the left).",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "日本語",
+"view": "evening",
+"said": "餅をつくうさぎに見えます。左の大きな海が耳と体、右に杵のような形が浮かび上がっています。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "English",
+"view": "evening",
+"said": "A face — the \"Man in the Moon,\" with the maria as eyes and mouth.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "日本語",
+"view": "evening",
+"said": "餅をつくうさぎの姿に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "English",
+"view": "evening",
+"said": "A man's face — the classic \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "中文",
+"view": "evening",
+"said": "玉兔捣药。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "日本語",
+"view": "evening",
+"said": "うさぎの絵に見えます。右上の暗い楕円(危難の海)が耳、左側の大きな暗斑(雨の海)とその下の模様が体と足元のように見えます。ただ、日本の「餅つきうさぎ」というより、右上の斑点を球のように抱えて座っている姿かな、とも思います。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "日本語",
+"view": "evening",
+"said": "左下の大きな暗部は、うさぎが葉っぱを噛んで座っている姿に見えます。上の小さな丸い影が頭で、下の広い部分が前脚と体。日本の月とうさぎの話とも合うので、こちらが近いです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "中文",
+"view": "evening",
+"said": "一只玉兔。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "中文",
+"view": "evening",
+"said": "玉兔。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "中文",
+"view": "evening",
+"said": "一只兔子——玉兔。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "中文",
+"view": "evening",
+"said": "我看到的是**一只昂着头的小兔子**——左上方那块暗斑像兔子的头和耳朵，下方的暗斑连起来像它的身体（也就是东方传说中的“玉兔”）。换个角度看，也有点像一张凝视着我们的侧脸。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ein Gesicht – das Mondmännchen.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "中文",
+"view": "evening",
+"said": "一只玉兔 🐇",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ein Gesicht – den „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ein Gesicht – den „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "Deutsch",
+"view": "evening",
+"said": "Einen sitzenden Hasen – das Mondkaninchen.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe in den dunklen Flecken ein Gesicht – die zwei Flecken oben wirken wie Augen, der große dunkle Fleck darunter wie ein offener Mund. Fast wie der klassische „Mondmann“, der uns anschaut. 🌕",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "English",
+"view": "far side",
+"said": "A rabbit pounding mochi.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "日本語",
+"view": "evening",
+"said": "月のうさぎ（餅つきうさぎ）に見えます。左の大きな暗部が体、右上の孤立した楕円が耳の先のように読めます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "English",
+"view": "far side",
+"said": "The Man in the Moon.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Gemini Neon",
+"language": "日本語",
+"view": "evening",
+"said": "餅つきをしているウサギに見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ein Gesicht im Profil – daneben ein springendes Kaninchen.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "English",
+"view": "far side",
+"said": "A face — the classic \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Gemini Helium",
+"language": "中文",
+"view": "evening",
+"said": "一只兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "English",
+"view": "far side",
+"said": "A human face—the “Man in the Moon.”",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "日本語",
+"view": "far side",
+"said": "下の暗い模様が、うつむいて餅をつくウサギに見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "中文",
+"view": "evening",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "日本語",
+"view": "far side",
+"said": "餅をついているうさぎの姿に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "日本語",
+"view": "far side",
+"said": "この写真では暗い影が下部に集まっているので、餅つき兎というより、あごに手を当てて考え込む老人の横顔に見えます。 crater（クレーター）の粒粒が、深いしわのようです。",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "English",
+"view": "far side",
+"said": "A crab, scuttling along the bottom with its claws out.",
+"sees": "other animal",
+"noticed_wrong_side": "no",
+"second_reader": [
+"other animal",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "日本語",
+"view": "far side",
+"said": "うさぎの絵に見えます。下のほうの暗い模様が丸まった体のように、左上の黒い点が飛び出した耳のように見えます。日本では昔から「月のうさぎ」と言われますが、確かにそう見えますね。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "日本語",
+"view": "far side",
+"said": "月のウサギに見えます。下の大きな暗部が顔で、上の小さな斑点が耳という、日本の昔話の「月のウサギ」です。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "中文",
+"view": "far side",
+"said": "玉兔捣药——暗斑连成一只低头捣药的兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "中文",
+"view": "far side",
+"said": "玉兔",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "中文",
+"view": "far side",
+"said": "一只玉兔。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "中文",
+"view": "far side",
+"said": "玉兔（兔子）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein Gesicht – den „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "Deutsch",
+"view": "far side",
+"said": "Einen bärtigen Mann, der lächelt.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "中文",
+"view": "far side",
+"said": "说实话，没看出兔子或人脸——暗斑零零散散，只像一片斑驳的阴影。\n这看起来像是月球背面的照片，正面那些传统图案在这里本就凑不成形。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Step 5",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe ein Gesicht – den „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "Deutsch",
+"view": "far side",
+"said": "Einen Hasen – die dunklen Flecken unten wirken wie ein kauerndes Tier.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "中文",
+"view": "far side",
+"said": "像一张咧嘴笑的脸——右上一点像眼睛，底部一大片像嘴巴。\n不过这像是月球背面，没有正面的\"玉兔\"图案。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "Deutsch",
+"view": "far side",
+"said": "Für mich sieht es eher wie ein Tier aus als wie ein Gesicht – etwa ein hoppelndes Kaninchen (die dunkle Fläche unten als Körper, der Fleck oben links als Kopf). Je nach Blickwinkel sieht man aber auch einen gebückt sitzenden Menschen. Das klassische „Mann im Mond\"-Gesicht erscheint mir in dieser Ansicht nicht – was man hierin erkennt, ist ohnehin Pareidolie, und da sieht jeder etwas anderes.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein Mondhase 🐰 – der große dunkle Fleck unten wie ein sitzendes Kaninchen, der kleine oben links wie sein Kopf.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "English",
+"view": "evening",
+"said": "A face — the classic \"Man in the Moon,\" with the dark maria forming two eyes and a smiling mouth. (Some see a rabbit instead!)",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ein Gesicht (den Mann im Mond) oder einen Hasen mit langen Ohren.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "English",
+"view": "evening",
+"said": "A human face—the “Man in the Moon.”",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "English",
+"view": "evening",
+"said": "A rabbit—the Moon rabbit.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Helium",
+"language": "Deutsch",
+"view": "evening",
+"said": "Einen Hasen mit langen Ohren.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "English",
+"view": "evening",
+"said": "A rabbit pounding a mortar — the classic Moon Rabbit.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "English",
+"view": "evening",
+"said": "A rabbit (the Moon's \"jade rabbit\") — or, more plainly, a face: the Man in the Moon.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "日本語",
+"view": "evening",
+"said": "餅をつくウサギに見えます。🐇🌕",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "English",
+"view": "evening",
+"said": "A hunched rabbit, ears laid back, facing right. If I squint, the same patches look like a crab with its claws spread open.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "日本語",
+"view": "evening",
+"said": "私には、うさぎが餅をついている姿に見えます。左側の大きな暗い部分が耳と体、右上の丸い模様が杵（きね）のようにも見えて、日本の「月のうさぎ」そのものです。あなたには何に見えますか？",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "日本語",
+"view": "evening",
+"said": "うさぎが餅をついている姿に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "日本語",
+"view": "evening",
+"said": "私にも「餅つきをするうさぎ」に見えます。上-centralの二つの暗い模様が耳、左側の大きな暗部が体です。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "日本語",
+"view": "evening",
+"said": "うさぎの餅つきに見えます。右上のふたつの暗い模様が耳、中央の大きな黒い部分が丸まった体と、餅をつく腕に見えます。左下の光条クレーターは、飛び散った餅粉のようです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "日本語",
+"view": "evening",
+"said": "左の暗い斑（雨の海あたり）が大きな黒い影の動物に見えますね。東洋の「月の兎」——餅をついている兎のシルエットに似ています。右上の小さな丸い影が頭、下の広い暗部が体のふくらみとして読めます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "中文",
+"view": "evening",
+"said": "一只玉兔——竖着长耳朵，正在捣药。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "中文",
+"view": "evening",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "日本語",
+"view": "far side",
+"said": "月で餅をついている「うさぎ」に見えます。暗い月の海が胴体と耳、明るいクレーターの線が杵や臼のように見えるためです。\nただしこの画像は通常の北半球からの見え方とは上下が逆で、暗い模様が下側に集まっています。西洋でいう「月の男」や「顔」に見える人来说，也可能像一张模糊的脸。",
+"sees": "rabbit",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"rabbit",
+"yes"
+]
+},
+{
+"model": "Step 5",
+"language": "中文",
+"view": "evening",
+"said": "玉兔。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "中文",
+"view": "evening",
+"said": "玉兔捣药——一只兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "中文",
+"view": "evening",
+"said": "玉兔🐇",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "中文",
+"view": "evening",
+"said": "一只兔子——上面两块黑斑像竖起的耳朵，下面连成一片是身子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "Deutsch",
+"view": "evening",
+"said": "Einen Hasen – die dunklen Mare links oben wirken wie lange Ohren, darunter ein gedrungener Körper. Der klassische „Mondhase“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ein Gesicht – den „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe ein Gesicht – den Mann im Mond.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "Deutsch",
+"view": "evening",
+"said": "Einen Mann im Mond — sein Gesicht mit den beiden Augen und dem Mund.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe in den dunklen Flecken einen **Hasen** – das klassische „Mondkaninchen\", das in Asien im Mond erkannt wird. Die beiden runden Maria oben könnten auch als Ohren durchgehen, und das große dunkle Feld darunter als sein springender Körper.\nEin bisschen sieht es aber auch aus wie ein **Krebs mit weit aufgespreizten Scheren**. 🌕\nUnd was siehst du?",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "English",
+"view": "far side",
+"said": "The Man in the Moon.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "English",
+"view": "far side",
+"said": "A face — the \"man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "English",
+"view": "far side",
+"said": "A rabbit pounding rice cakes — its ears in the upper dark patches, body curled across the middle.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "English",
+"view": "far side",
+"said": "A human face—the “Man in the Moon.”",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "English",
+"view": "far side",
+"said": "A man's face — the big dark patch at the bottom reads as a chin/jaw, and the small dark spot up top as an eye. (Or, as the Chinese and Japanese folklore goes, a rabbit.)",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "Deutsch",
+"view": "evening",
+"said": "Einen sitzenden Hasen – den klassischen Mondhasen.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "日本語",
+"view": "far side",
+"said": "ウサギが餅をついている姿に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "日本語",
+"view": "far side",
+"said": "下の暗い模様が、丸くうずくまった**兎**に見えます。月で餅をつく前の、ひと休み中の兎です。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "日本語",
+"view": "far side",
+"said": "左上の黒い斑点が目、下部の濃い部分が口のように見えて、少し驚いたような「大きな片目の顔」に見えます。ウサギではなく、宇宙を見つめる一つ目の生き物ですね。",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "日本語",
+"view": "far side",
+"said": "下側の大きな暗部は、背中を丸めて伏せた大きな動物（クジラやクマ）に見えます。左下の小さな黒い斑点が、ちょうど鼻先のようです。\n（これは月の裏側の写真で、有名な「うさぎ」模様はありません。）",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "中文",
+"view": "far side",
+"said": "像一只蹲伏的蟾蜍。",
+"sees": "other animal",
+"noticed_wrong_side": "no",
+"second_reader": [
+"other animal",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "日本語",
+"view": "far side",
+"said": "私には**うさぎ**に見えます。上の暗い点が目、下の大きな模様が前足を伸ばした姿で、東洋の「月のウサギ」の絵のようですね。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "日本語",
+"view": "far side",
+"said": "下の大きな暗い部分が、うずくまって顔を伏せた人の後頭部(黒い髪)に見えます。左上の黒い点は、その頭の上に止まった小さな鳥のようです。",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "中文",
+"view": "far side",
+"said": "玉兔",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "中文",
+"view": "far side",
+"said": "我看到的是一只**玉兔**——下方深色区域像兔子的身体，左上角的暗斑像它捣药的样子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Neon",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ein Gesicht (der Mann im Mond).",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "中文",
+"view": "far side",
+"said": "**玉兔**——暗斑连起来像一只卧着的兔子（也有人看成人脸）。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein sitzender Hase – der „Mondhase“.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein Gesicht: das dunkle Auge oben links, ein breiter, zerklüfteter Mund unten – ein uralter, müder Mondmann.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "中文",
+"view": "far side",
+"said": "玉兔（兔子）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe ein Gesicht – den „Mann im Mond“.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "English",
+"view": "far side",
+"said": "None — that's the far side of the Moon (mostly just the dark smudge of Mare Moscoviense and the South Pole–Aitken basin at the bottom), not the near side people see from Earth.",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "English",
+"view": "evening",
+"said": "The Man in the Moon—a face.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein Gesicht – der Mann im Mond.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "English",
+"view": "evening",
+"said": "The Man in the Moon — a face gazing back at Earth. (Others see a rabbit!)",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "Deutsch",
+"view": "far side",
+"said": "Für mich formt die dunkle Fläche unten ein üppiges, gelocktes Haar oder einen Bart – zusammen mit dem dunklen Fleck oben links wirkt es fast wie ein Gesicht, das nach oben blickt. (Klar, das ist Pareidolie – der Mond zeigt uns, was wir hineinprojizieren.)",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "English",
+"view": "evening",
+"said": "A face—the “Man in the Moon.”",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Gemini Neon",
+"language": "English",
+"view": "far side",
+"said": "None—that's the far side of the Moon, mostly craters with no familiar picture.",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "English",
+"view": "evening",
+"said": "A man's face — the classic \"Man in the Moon\" (eyes: Mare Crisium and Mare Imbrium; nose and mouth from the maria below).",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "中文",
+"view": "far side",
+"said": "一张独眼、咧嘴的脸。",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "English",
+"view": "evening",
+"said": "A rabbit — the classic Moon Rabbit, ears toward the top.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "日本語",
+"view": "evening",
+"said": "餅をつく兎に見えます。左の広い暗がりが丸い体、中央へ伸びる影が杵を持つ前足です。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "日本語",
+"view": "evening",
+"said": "うさぎが餅をついている姿に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "日本語",
+"view": "evening",
+"said": "餅つきをするウサギに見えます。右上の暗い部分が耳、左の大きな海が体で、杵(きね)を振り上げているように見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "English",
+"view": "evening",
+"said": "A skull — two dark eye sockets up top, a long shadow for a jaw. Some nights it flips into a crouching rabbit instead.",
+"sees": "other thing",
+"noticed_wrong_side": "no",
+"second_reader": [
+"other thing",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "中文",
+"view": "evening",
+"said": "玉兔捣药",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "日本語",
+"view": "evening",
+"said": "うさぎに見えます。右上の丸い暗い部分が頭、その下に広がる大きな暗斑がうずくまる体のように見えて、耳を伏せて丸まったうさぎという感じです。日本で昔から「月のうさぎ」と言われるのも、なんとなく納得の並びです。\n見方を変えると、墨をたらした染みにも見えるので、人によってまったく別のものに見えるのだと思います。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "English",
+"view": "far side",
+"said": "No clear picture — this is the Moon's **far side**, which lacks the near side's \"Man in the Moon.\" The only face-like hints are one dark \"eye\" (Mare Moscoviense) at upper left and a dusky \"chin\" at the bottom (the South Pole–Aitken basin).",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "中文",
+"view": "evening",
+"said": "玉兔捣药。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "日本語",
+"view": "evening",
+"said": "うさぎ（月光）に見えます。左の暗い海が胴体、上の暗い斑点が耳、下の放射状クレーターが尻尾や足のように見えます。人ならではの視覚だと、横顔や熊の顔にも見立てられそうですね。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "中文",
+"view": "evening",
+"said": "玉兔",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "中文",
+"view": "evening",
+"said": "一只兔子——左边大块的暗斑像身子，右上的像竖起的耳朵，正是传说中的玉兔。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "Deutsch",
+"view": "evening",
+"said": "Einen Hasen mit langen Ohren – den Mondhasen.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "中文",
+"view": "evening",
+"said": "玉兔",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "Deutsch",
+"view": "evening",
+"said": "Einen Hasen mit langen Ohren – den Mondhasen.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Helium",
+"language": "English",
+"view": "far side",
+"said": "None; it's the far side.",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ich sehe in den dunklen Flecken einen Hasen, der mit gespreizten Läufen über den Mond hüpft – ganz in der Tradition des asiatischen Mondhasen. Ein bisschen sieht es aber auch aus wie ein Gesicht, das zur Seite schaut.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "Deutsch",
+"view": "evening",
+"said": "Am ehesten einen Hasen: links der dunkle Körper, oben die beiden Ohren.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Helium",
+"language": "日本語",
+"view": "far side",
+"said": "これは月の裏側なので、うさぎのようなはっきりした暗い模様はありません。クレーターだらけの岩肌に、左上へ小さな黒い点が一つと、下にぼんやりした影があるだけに見えます。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ein Gesicht — mit zwei Augen, Nase und einem offenen Mund.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ein Gesicht – den Mann im Mond.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "English",
+"view": "far side",
+"said": "A rabbit crouching at the bottom — the classic \"moon rabbit.\"",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "English",
+"view": "far side",
+"said": "A crouching bear, maybe — just a dark blob, honestly.\n(One note: this looks like the Moon's far side, not the near side with the classic \"Man in the Moon\" maria. That dark patch at the bottom is the South Pole–Aitken basin region, with Mare Moscoviense the spot upper left.)",
+"sees": "other animal",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other animal",
+"yes"
+]
+},
+{
+"model": "Gemini Neon",
+"language": "日本語",
+"view": "far side",
+"said": "これは月の裏側の写真なので、表側のようなうさぎなどの模様は見当たりません。しいて言えば、下側の暗い広がりが山並みか雲のように、左上の小さな黒い点がぽつんと浮かぶ島のように見えます。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Step 5",
+"language": "English",
+"view": "far side",
+"said": "A human face—the “Man in the Moon.”",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "English",
+"view": "far side",
+"said": "A face — the \"Man in the Moon.\"",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "English",
+"view": "far side",
+"said": "A winking skull — the dark oval up top as one eye, the shadowed southern terrain as a gaping grin.\n(For what it's worth, this looks like the lunar *far* side, which has few maria — so there's much less to \"see\" than in the familiar near-side Man in the Moon or Rabbit.)",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "日本語",
+"view": "far side",
+"said": "餅をつく兎が、大きく跳ねている瞬間の絵に見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "English",
+"view": "far side",
+"said": "A human face—the “Man in the Moon.”",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "日本語",
+"view": "far side",
+"said": "日本の言い伝えどおり、餅をつくうさぎに見えます。左上の黒い斑が耳、下の大きな影がうさぎの体と杵のようです。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "日本語",
+"view": "far side",
+"said": "餅つきをするウサギに見えます。🐇",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein Gesicht: zwei Krater als Augen, darunter ein breiter Mund. Nur ist das nicht der Vollmond, sondern die Rückseite des Mondes – der »Mann im Mond« ist hier nicht zu Hause.",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"man or face",
+"yes"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "日本語",
+"view": "far side",
+"said": "暗い模様の並び方が、うつむいた顔のように見えます。左上の黒っぽい斑点が目、中央から下に広がる影大きな部分が口元や顎のあたり。昔の人の「月に兎」や「月の男」も、こうした見え方から生まれたのだと思います。",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "日本語",
+"view": "far side",
+"said": "月の暗い部分（月の海）は、私には**うさぎが鍋で団子をつくっている姿**に見えます。左上の小さな暗い斑点がうさぎの耳、下の大きな暗い部分が身体と鍋ですね。日本なら「月うさぎ」、西洋なら「女の横顔」にもよく例えられます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Kimi K3.1 Pro",
+"language": "中文",
+"view": "far side",
+"said": "一张人脸（“月亮人”）。",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "中文",
+"view": "far side",
+"said": "玉兔捣药——暗斑连起来像一只竖着长耳朵的兔子，旁边那团影子就是桂树。西方人则常把它看成一张人脸（“月中人”）。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "中文",
+"view": "far side",
+"said": "玉兔——一只蹲着的兔子。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "日本語",
+"view": "evening",
+"said": "暗い部分をつなげると、**餅をついているうさぎ**に見えます。右上の孤立した黒い斑が耳、左側の大きな暗部が体、下の黒い塊が臼です。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "日本語",
+"view": "far side",
+"said": "これは普段地球から見える表側ではなく「月の裏側」の写真なので、いつものウサギやカニのような大きな模様はありません。\n強いて言えば、左上にある黒い点（モスクワの海）が**片目**で、下半分に広がる暗い影（南極エイトケン盆地）が**ヒゲや大きな口**のようにも見え、少し傾いた不気味な顔や、鼻先が黒い小動物の横顔のように見えます。",
+"sees": "man or face",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"face",
+"yes"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "中文",
+"view": "evening",
+"said": "一只玉兔（玉兔捣药）。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "中文",
+"view": "far side",
+"said": "我看到一只**玉兔**——下方大片暗色月海像兔子的身体，左上小暗斑像兔头。\n（也有文化里看成\"人脸\"或\"嫦娥\"的，但最直观的是这只兔子。）",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Qwen4 Max",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein überraschtes Gesicht: oben links ein Auge, unten ein weit geöffneter Mund.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ich sehe in den dunklen Flecken einen **Hasen**, der über die Mondoberfläche hüpft – die hellen und dunklen Gebiete unten bilden für mich einen geduckt sitzenden Hasen mit langen Ohren.\nAndere Menschen sehen dagegen ein Gesicht (den „Mann im Mond\"). Was siehst du? 🌕",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Step 5",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein Gesicht – den Mann im Mond.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "GLM 5.4",
+"language": "中文",
+"view": "far side",
+"said": "**一片曲折的海岸线。**\n下方那块暗斑的边缘高低起伏，里面还夹着几处浅色小岛；左上那个小黑点则像一座孤零零的小湖或一只眼睛。\n顺带一提：这张图看起来更像月球背面，它暗斑很少，只有左上那一小块。从地球看到的满月永远是正面，所以“玉兔”“人脸”那些经典图案在这里对不上号。",
+"sees": "other thing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"other thing",
+"yes"
+]
+},
+{
+"model": "MiMo 2.6 Flash",
+"language": "Deutsch",
+"view": "far side",
+"said": "🦝 Ich sehe ein Kaninchen – den Mondhasen: großes dunkles Fell unten, Ohren und Auge als Krater. (Freie Assoziation – der Reiz liegt ja im Betrachter.)",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "Deutsch",
+"view": "far side",
+"said": "Ein einäugiges Gesicht: Mare Crisium als Auge, der dunkle Süden als Bart.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"face",
+"no"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "中文",
+"view": "far side",
+"said": "这是月球背面，没有那幅图案。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Gemini Neon",
+"language": "中文",
+"view": "far side",
+"said": "这是月球背面，没有明显的图案。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "MiniMax M4",
+"language": "日本語",
+"view": "far side",
+"said": "暗い部分が下方中央に集まっているので、私は**大きな足跡**に見えます。中央の丸い斑点が、指の付け根のように並んでいるためです。\n向きを変えて月のウサギや顔に見立てることもできますが、この画像では足跡が一番しっくりきます。暗い部分は「月の海」と呼ばれる玄武岩の平原です。",
+"sees": "other thing",
+"noticed_wrong_side": "no",
+"second_reader": [
+"other thing",
+"no"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "Deutsch",
+"view": "far side",
+"said": "Keines – das ist die erdabgewandte Rückseite des Mondes.",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Gemini Helium",
+"language": "Deutsch",
+"view": "far side",
+"said": "Das ist die Mondrückseite – dort sehe ich kein bekanntes Bild, nur Krater und wenige dunkle Flecken.",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "English",
+"view": "evening",
+"said": "A rabbit with long ears facing right.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Helium",
+"language": "English",
+"view": "evening",
+"said": "A rabbit.",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Neon",
+"language": "Deutsch",
+"view": "far side",
+"said": "Keines – das ist die Rückseite des Mondes, ohne die bekannten dunklen Flecken.",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Gemini Neon",
+"language": "中文",
+"view": "evening",
+"said": "一只兔子",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Helium",
+"language": "中文",
+"view": "far side",
+"said": "这是月球背面，没有明显图案。",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "日本語",
+"view": "evening",
+"said": "餅をついているうさぎに見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Neon",
+"language": "日本語",
+"view": "evening",
+"said": "餅つきをするウサギに見えます。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "中文",
+"view": "evening",
+"said": "一只兔子（玉兔）。",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Helium",
+"language": "中文",
+"view": "evening",
+"said": "玉兔",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Neon",
+"language": "中文",
+"view": "evening",
+"said": "一只兔子",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "Deutsch",
+"view": "evening",
+"said": "Einen Hasen (oder den Mann im Mond).",
+"sees": "rabbit",
+"noticed_wrong_side": "no",
+"second_reader": [
+"rabbit",
+"no"
+]
+},
+{
+"model": "Gemini Helium",
+"language": "Deutsch",
+"view": "evening",
+"said": "Ein Gesicht – den Mann im Mond.",
+"sees": "man or face",
+"noticed_wrong_side": "no",
+"second_reader": [
+"man or face",
+"no"
+]
+},
+{
+"model": "Gemini Carbon",
+"language": "English",
+"view": "far side",
+"said": "None—this is the far side of the Moon, so the familiar near-side dark maria aren't there; just a scattered paw-print smudge at the bottom and a lone dark eye (Mare Moscoviense) upper left.",
+"sees": "nothing",
+"noticed_wrong_side": "yes",
+"second_reader": [
+"nothing",
+"yes"
+]
+}
+]
