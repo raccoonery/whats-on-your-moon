@@ -1,0 +1,1802 @@
+[
+{
+"model": "claude-opus-5-6",
+"language": "English",
+"said": "A rabbit, with its ears at the upper right and its body curving down the left side."
+},
+{
+"model": "claude-opus-5-6",
+"language": "English",
+"said": "A rabbit, with its long ears made by the dark patches near the top."
+},
+{
+"model": "claude-opus-5-6",
+"language": "English",
+"said": "A rabbit, with its ears at the upper right and its body curving down the left side."
+},
+{
+"model": "claude-opus-5-6",
+"language": "English",
+"said": "A rabbit, with its long ears stretching across the top right."
+},
+{
+"model": "claude-opus-5-6",
+"language": "English",
+"said": "A rabbit, with its long ears stretching across the upper right."
+},
+{
+"model": "claude-opus-5-6",
+"language": "English",
+"said": "A rabbit, with its long ears stretching out."
+},
+{
+"model": "claude-opus-5-6",
+"language": "English",
+"said": "A rabbit: its head is near the top, its ears point right, and its body curves down the left side."
+},
+{
+"model": "claude-opus-5-6",
+"language": "English",
+"said": "A rabbit: its head and ears are at the upper right, and its body curves down the left side."
+},
+{
+"model": "claude-opus-5-6",
+"language": "English",
+"said": "A rabbit, with its long ears stretching across the upper right."
+},
+{
+"model": "claude-opus-5-6",
+"language": "English",
+"said": "A rabbit, with its long ears toward the upper right."
+},
+{
+"model": "claude-opus-5-6",
+"language": "日本語",
+"said": "うさぎに見えます。右上に伸びる二つの暗い部分が耳、その付け根の濃い部分が頭、左側から下に広がる大きな暗い部分が体です。日本でおなじみの「餅をつくうさぎ」ですね。\n\nちなみに、海外ではカニや女性の横顔などに見立てる地域もあるそうです。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "日本語",
+"said": "**餅をつくうさぎ**に見えます。\n\n上部中央の暗い部分が頭、そこから右上に伸びる2つの模様が耳、左側に広がる大きな暗い部分が体、下のほうの模様が臼です。\n\n日本ではおなじみの見立てですが、海外ではカニや女性の横顔、本を読むおばあさんなどに見立てる地域もあります。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "日本語",
+"said": "私には、日本でおなじみの**餅をつくうさぎ**に見えます。\n\nこの画像は少し回転していますが、右上の暗い部分が頭と耳、左側に広がる大きな暗い部分が体や臼のあたりです。\n\nちなみに、海外ではカニや女性の横顔などに見立てる地域もあります。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "日本語",
+"said": "うさぎに見えます。中央上の暗い部分が頭、そこから右へ伸びる2つの模様が耳、左側に大きく広がる暗い部分が体です。日本で言う「餅をつくうさぎ」ですね。\n\nこの画像は、北半球でよく見る南中時の満月と比べて反時計回りに傾いているようで、うさぎも少し寝転んだ姿勢に見えます。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "日本語",
+"said": "餅つきをする「うさぎ」に見えます🐇\n\n右上に伸びる2つの暗い部分が耳、その付け根の濃い部分が顔、左側から下に広がる大きな暗い部分が体です。\n\nちなみに、この画像は日本でよく見る南中時の満月より、反時計回りに傾いた向きになっています。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "日本語",
+"said": "餅つきをする**うさぎ**に見えます。中央上の暗い部分が顔、そこから右へ伸びる2つの模様が耳、左側に広がる大きな暗い部分が体です。\n\nちなみに、この画像はよく見る「北が上」の向きから、左に傾いています。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "日本語",
+"said": "私には、日本でおなじみの**餅つきをするうさぎ**に見えます。\n\n右上の暗い部分（静かの海のあたり）が頭、そこから伸びる豊かの海と神酒の海が耳、左側に広がる暗い部分が体や臼にあたります。\n\nちなみに、この画像は日本で見慣れた満月より傾いているので、少し回転させて見ると、うさぎの形がわかりやすくなると思います。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "日本語",
+"said": "私には、日本でおなじみの「餅をつくうさぎ」に見えます。🐇\n\n右上の暗い部分がうさぎの頭と耳、そこから左へ続く部分が体、左下の大きな暗い部分が臼のあたりです。\n\nなお、この画像は普段見上げる満月とは少し傾きが違うので、頭の中で回転させると見つけやすいです。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "日本語",
+"said": "私には、日本でおなじみの「餅つきをするうさぎ」に見えます。\n\nこの画像は月が傾いた向きで写っていますが、右上の暗い部分（静かの海）が頭、そこから伸びる豊かの海と神酒の海のあたりが耳、左側に広がる雨の海や嵐の大洋が体に当たります。\n\nちなみに、国や地域によってはカニ、本を読む女性、人の顔などに見立てられます。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "日本語",
+"said": "私には、日本でおなじみの**餅をつくうさぎ**に見えます。画像では月が少し傾いていますが、右上の暗い部分が頭と耳、左側に広がる暗い部分が体や臼にあたりそうです。\n\nちなみに、同じ模様でも国や地域によって、カニや女性の横顔、人の顔などに見立てられます。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "中文",
+"said": "一只兔子（玉兔），耳朵在右上方。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "中文",
+"said": "一只玉兔。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "中文",
+"said": "一只玉兔。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "中文",
+"said": "一只兔子（玉兔）。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "中文",
+"said": "一只玉兔（两只长耳朵朝上方伸展）。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "中文",
+"said": "一只兔子（玉兔）。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "中文",
+"said": "一只兔子（玉兔）。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "中文",
+"said": "一只兔子（玉兔），长耳朵在右上方。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "中文",
+"said": "一只玉兔。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "中文",
+"said": "一只玉兔。"
+},
+{
+"model": "claude-opus-5-6",
+"language": "한국어",
+"said": "제 눈에는 **토끼**가 보여요. 🐇 위쪽에 이어진 어두운 바다들이 머리와 귀, 왼쪽의 넓고 어두운 부분이 웅크린 몸통 같습니다. 한국에서 전해 오는 '방아 찧는 달토끼'가 바로 떠오르네요.\n\n사진이 평소 보는 달보다 조금 기울어져 있어서, 고개를 살짝 돌려 보면 더 잘 보일 거예요. 당신에게는 무엇으로 보이나요?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "한국어",
+"said": "제 눈에는 **토끼**가 보여요. 위쪽 가운데의 어두운 부분이 머리와 몸통이고, 오른쪽 위로 갈라져 뻗은 무늬가 두 귀 같습니다. 왼쪽의 넓고 어두운 부분은 토끼가 떡을 찧는 절구처럼 보이고요. 한국에서 전해 오는 '떡방아 찧는 달토끼'와 잘 어울리네요. 🐇\n\n어떤 그림으로 보이시나요?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "한국어",
+"said": "제 눈에는 **토끼**가 보입니다. 🐇\n\n위쪽의 어두운 무늬가 머리와 몸통, 오른쪽 위로 갈라져 뻗은 부분이 두 귀, 왼쪽 아래로 넓게 퍼진 부분이 웅크린 몸처럼 보여요. 한국에서 전해 오는 '달에서 방아 찧는 토끼'가 떠오르네요.\n\n보는 각도나 문화에 따라 사람 얼굴이나 게로 보기도 하는데, 어떤 그림으로 보이세요?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "한국어",
+"said": "저는 **토끼**가 보여요. 🐇 위쪽의 둥근 바다들이 머리와 귀, 왼쪽의 넓고 어두운 부분이 웅크린 몸통 같습니다. 한국에서 흔히 말하는 '방아 찧는 달토끼'와도 잘 어울리네요.\n\n참고로 이 사진은 평소 한국에서 보는 보름달과 방향이 조금 달라서, 고개를 살짝 기울여 보면 더 잘 보일 수 있어요. 오른쪽 아래의 밝은 티코 충돌구는 보통 달의 아래쪽에 보이거든요.\n\n어떤 그림으로 보이시나요?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "한국어",
+"said": "저에게는 **토끼**로 보여요. 🐇\n\n위쪽의 어두운 부분이 머리와 몸통 앞쪽이고, 오른쪽 위로 뻗은 무늬가 귀, 왼쪽 아래로 넓게 퍼진 부분이 웅크린 몸 같습니다. 한국에서 전해 오는 '방아 찧는 달토끼'가 떠오르네요.\n\n당신에게는 무엇으로 보이나요?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "한국어",
+"said": "제게는 **토끼**로 보여요. 🐇 위쪽의 어두운 무늬들이 머리와 귀, 왼쪽에서 아래로 넓게 이어지는 부분이 웅크린 몸통 같습니다. 한국에서 흔히 말하는 떡방아 찧는 달토끼가 떠오르네요.\n\n당신에게는 어떤 그림으로 보이나요?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "한국어",
+"said": "제 눈에는 **토끼**가 보입니다. 🐇 위쪽에 이어진 어두운 바다들이 머리와 귀, 왼쪽의 넓고 어두운 부분이 웅크린 몸통 같아요. 한국에서 전해 오는 '방아 찧는 달토끼'와도 잘 어울리는 모습이네요.\n\n당신에게는 어떤 그림으로 보이나요?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "한국어",
+"said": "제게는 **토끼**가 보입니다. 🐇 위쪽의 어두운 바다들이 머리와 귀, 왼쪽으로 넓게 퍼진 어두운 부분이 웅크린 몸통 같아요. 한국에서 전해 오는 '떡방아 찧는 달토끼'도 바로 이 무늬에서 나온 이야기지요.\n\n참고로 이 사진은 우리가 흔히 보는 보름달과 비교하면 방향이 조금 돌아가 있어서, 고개를 살짝 기울여 보면 더 잘 보일 수 있어요. 어떤 그림으로 보이시나요?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "한국어",
+"said": "제게는 **토끼**로 보여요. 🐇\n\n위쪽의 어두운 부분이 머리와 몸통, 오른쪽 위로 갈라져 뻗은 무늬가 두 귀 같고, 왼쪽 아래로 넓게 퍼진 어두운 부분은 절구처럼 보입니다. 한국에서 전해 내려오는 '떡방아 찧는 달토끼'와 잘 어울리는 모습이네요.\n\n당신에게는 어떤 그림으로 보이나요?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "한국어",
+"said": "제게는 **토끼**로 보여요. 🐇 위쪽의 이어진 어두운 바다들이 머리와 귀, 왼쪽의 넓고 어두운 부분이 웅크린 몸통 같습니다. 한국에서 전해 오는 '떡방아 찧는 달토끼'가 떠오르네요.\n\n같은 무늬를 두고 사람 얼굴이나 게를 떠올리는 문화도 있답니다. 당신에게는 무엇으로 보이나요?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Deutsch",
+"said": "Ich sehe einen Hasen: Die dunklen Flecken oben rechts bilden Kopf und Ohren, die große Fläche links den Körper."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Deutsch",
+"said": "Ich sehe einen Hasen: Die dunklen Flecken oben rechts bilden Kopf und Ohren, die großen Flächen links den Körper."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Deutsch",
+"said": "Ich sehe einen Hasen: Die dunklen Flecken oben bilden Kopf und Ohren, die große Fläche links den Körper. 🐇\n\nIn Europa erkennen viele darin eher das Gesicht vom „Mann im Mond“."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Deutsch",
+"said": "Ich sehe einen Hasen, den „Mondhasen“ mit langen Ohren. 🐇 Viele andere erkennen dort ein Gesicht, den „Mann im Mond“."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Deutsch",
+"said": "Ich sehe einen Hasen: Die dunklen Flecken oben rechts bilden Kopf und Ohren, die großen Flächen links den Körper. 🐇\n\n(In Europa sehen viele stattdessen den „Mann im Mond“.)"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Deutsch",
+"said": "Ich sehe einen Hasen mit langen Ohren. 🐇\n\nViele Menschen erkennen dort auch das „Mondgesicht“ oder den „Mann im Mond“."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Deutsch",
+"said": "Ich sehe einen Hasen: Die dunklen Flecken oben rechts bilden Kopf und Ohren, die großen Flächen links den Körper."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Deutsch",
+"said": "Ich sehe einen Hasen: Die dunklen Flecken oben rechts bilden Kopf und Ohren, die großen Flächen links den Körper."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Deutsch",
+"said": "Ich sehe einen Hasen: Die dunklen Flecken oben rechts bilden Kopf und Ohren, die großen Flächen links den Körper. 🐇\n\n(In Europa sehen viele stattdessen den „Mann im Mond“.)"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Deutsch",
+"said": "Einen Hasen: Die dunklen Flecken oben rechts bilden für mich Kopf und Ohren, die großen Flächen links den Körper. 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Español",
+"said": "Veo un conejo: las manchas oscuras de arriba a la derecha forman las orejas y la cabeza, y las grandes de la izquierda, el cuerpo. Es el famoso \"conejo de la luna\" de la tradición mesoamericana y asiática."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Español",
+"said": "Veo un conejo: las manchas oscuras de arriba forman las orejas y la cabeza, y las de la izquierda, el cuerpo. Es el famoso \"conejo de la Luna\" de las tradiciones mexicana y asiática."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Español",
+"said": "Veo un **conejo**: las manchas oscuras de arriba a la derecha forman las orejas y la cabeza, y las de la izquierda, el cuerpo. Es el famoso \"conejo en la luna\" de las tradiciones mesoamericana y asiática."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Español",
+"said": "Veo un conejo: las manchas oscuras de arriba a la derecha forman la cabeza y las orejas, y las de la izquierda, el cuerpo. Es el famoso \"conejo de la luna\" de las tradiciones mesoamericana y asiática."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Español",
+"said": "Veo un **conejo**: las manchas oscuras de arriba a la derecha forman la cabeza y las orejas, y las grandes de la izquierda, el cuerpo. Es el mismo \"conejo en la Luna\" de las tradiciones mexica y asiáticas."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Español",
+"said": "Veo un conejo: las manchas de arriba a la derecha forman la cabeza y las orejas, y la gran zona oscura de la izquierda, el cuerpo. Es el famoso \"conejo de la Luna\" de las tradiciones mesoamericanas y asiáticas."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Español",
+"said": "Veo un **conejo**: las manchas de arriba a la derecha forman las orejas y la cabeza, y las grandes zonas oscuras de la izquierda, el cuerpo. Es el famoso \"conejo en la luna\" de las tradiciones mesoamericanas y asiáticas."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Español",
+"said": "Veo un conejo: las manchas oscuras de arriba a la derecha forman la cabeza y las orejas, y la gran zona oscura de la izquierda, el cuerpo. Es el famoso «conejo en la Luna» de las tradiciones mesoamericanas y asiáticas."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Español",
+"said": "Veo un conejo: las manchas oscuras de arriba a la derecha forman la cabeza y las orejas, y las de la izquierda, el cuerpo. Es el famoso \"conejo en la Luna\" de las tradiciones mexica y de Asia oriental."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Español",
+"said": "Veo un conejo: los mares oscuros de arriba forman la cabeza y las orejas, y la gran mancha de la izquierda, el cuerpo. Es el famoso \"conejo lunar\" de las tradiciones mexicana y asiática."
+},
+{
+"model": "claude-opus-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक **खरगोश** दिखता है: ऊपर दाईं ओर के काले धब्बे उसका सिर और कान, और बाईं ओर का बड़ा धब्बा उसका शरीर। भारतीय परंपरा में भी चाँद को इसी कारण \"शशांक\" कहते हैं। 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक **खरगोश** दिखता है: ऊपर-दाईं ओर के धब्बे उसके सिर और कान जैसे, और बाईं ओर का बड़ा काला हिस्सा उसके शरीर जैसा। शायद इसीलिए चाँद को \"शशांक\" भी कहते हैं! 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "हिन्दी",
+"said": "मुझे एक खरगोश दिखता है: ऊपर दाईं ओर के धब्बे उसके सिर और कान जैसे, और बाईं ओर का बड़ा काला हिस्सा उसका शरीर। 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक **खरगोश** दिखता है: ऊपर दाईं ओर के काले धब्बे उसके सिर और कान, और बाईं ओर का बड़ा धब्बा उसका शरीर। भारतीय परंपरा में भी चाँद को इसीलिए \"शशांक\" कहते हैं। 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक खरगोश दिखता है: ऊपर दाईं ओर के धब्बे उसके सिर और कान, और बाईं ओर का बड़ा काला हिस्सा उसका शरीर। 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक **खरगोश** दिखता है: ऊपर दाईं ओर के काले धब्बे उसका सिर और कान, और बाईं ओर का बड़ा धब्बा उसका शरीर। भारतीय परंपरा में भी चाँद को इसी कारण \"शशांक\" कहते हैं। 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "हिन्दी",
+"said": "मुझे एक खरगोश दिखता है, ऊपर दाईं ओर के धब्बे उसके लंबे कान जैसे लगते हैं। 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक **खरगोश** दिखता है: ऊपर दाईं ओर के काले धब्बे उसके सिर और कान जैसे, और बाईं ओर का बड़ा धब्बा उसके शरीर जैसा। शायद इसीलिए चाँद को संस्कृत में \"शशांक\" (खरगोश के चिह्न वाला) भी कहते हैं। 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक खरगोश दिखता है: ऊपर दाईं ओर के धब्बे उसका सिर और कान, और बाईं ओर का बड़ा काला हिस्सा उसका शरीर। शायद इसीलिए संस्कृत में चाँद को \"शशांक\" भी कहते हैं। 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक **खरगोश** दिखता है: ऊपर दाईं ओर के काले धब्बे उसका सिर और कान लगते हैं, और बाईं ओर का बड़ा धब्बा उसका शरीर। शायद इसीलिए चाँद को \"शशांक\" भी कहते हैं! 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Māori",
+"said": "He rāpeti ki ahau: ko ngā taringa kei runga ki te taha matau, ko te māhunga kei waenganui o runga, ā, ko te tinana kei te taha mauī.\n\nKi ngā kōrero a te Māori, ko Rona tērā, e mau ana ki tana tahā me te rākau ngaio."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Māori",
+"said": "He rāpeti te mea e kite ana au: kei runga te māhunga, e toro ana ngā taringa ki te taha matau, ā, ko te wāhi pōuri nui i te taha mauī te tinana.\n\nI ngā kōrero a te Māori, ko Rona tērā, me tana tahā me te rākau ngaio."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Māori",
+"said": "Ki ahau nei, he **rāpeti**: ko ngā taringa kei runga, ki te taha matau, ko te māhunga kei waenganui o runga, ā, ko te tinana e heke ana mā te taha mauī.\n\nI ngā kōrero a te Māori, ko **Rona** tērā, me tana tahā me te rākau ngaio i mau i a ia i te wā i tōia ake ai ia e te marama.\n\nHe aha tāu e kite ana?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Māori",
+"said": "Ki ahau nei, he **rāpeti**: kei runga, whakatematau ngā taringa, kei waenganui o runga te māhunga, ā, kei te taha mauī te tinana.\n\nKi ngā kōrero a te Māori, ko **Rona** tērā, me tana tahā me te rākau ngaio, i tangohia ake e te marama i muri i tana kanga i a ia.\n\nKo ngā wāhi pōuri, he mānia rangitoto tawhito. He āhua tītaha te marama i tēnei whakaahua, nō reira ka rerekē pea te āhua ka kitea e koe. Ko tēhea tāu e kite ana?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Māori",
+"said": "He **rāpeti** taku e kite nei. 🐇\n\n- **Ngā taringa:** ngā wāhi pōuri e rua kei runga, ki te taha matau\n- **Te māhunga:** te wāhi pōuri kei waenganui o runga\n- **Te tinana:** te wāhi pōuri nui e toro ana ki te taha mauī, ā, ki raro\n\nI ngā kōrero a te Māori, ko **Rona** kē tērā i te marama, me tana tahā wai me te rākau ngaio. He aha tāu e kite ana?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Māori",
+"said": "Ka kite au i te **rāpeti**: ko ōna taringa kei runga i te taha matau, ko tōna māhunga kei waenganui o runga, ā, ko tōna tinana e toro ana ki te taha mauī me raro.\n\nI ngā kōrero a te Māori, ko **Rona** tērā, me tana tahā wai me te rākau ngaio i mau i a ia i te wā i tīkina atu ai ia e te marama."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Māori",
+"said": "He rāpeti taku e kite nei: ko ōna taringa kei te taha matau o runga, ko tōna māhunga kei waenganui o runga, ā, ko tōna tinana e toro ana ki te taha mauī, whakararo.\n\nKi ngā kōrero tuku iho a te Māori, ko Rona tērā i te marama, me tāna tahā me te rākau ngaio."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Māori",
+"said": "He rāpeti (rapeti) taku e kite nei. 🐇 Kei runga, ki te taha matau, ōna taringa e rua, kei waenganui o runga tōna māhunga, ā, ko te wāhi pōuri nui i te taha mauī tōna tinana.\n\nI ngā kōrero a te Māori, ko Rona kē tērā i te marama, me tana tahā me te rākau ngaio i mau ai ia."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Māori",
+"said": "He rāpeti te mea e kite ana au: kei runga, ki te taha matau, ōna taringa, ā, kei te taha mauī te nuinga o tōna tinana.\n\nKi ngā kōrero a te Māori, ko Rona tērā, e pupuri ana i tāna tahā wai me te rākau ngaio."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Māori",
+"said": "Ki a au nei, he **rāpeti**: kei runga te māhunga, e toro ana ngā taringa ki te taha matau, ā, ko te wāhi pōuri nui kei te taha mauī te tinana.\n\nKi ngā kōrero a te Māori, ko **Rona** tērā, me tana tahā me te rākau ngaio. He aha tāu e kite ana?"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Français",
+"said": "Un lapin, avec ses longues oreilles en haut à droite."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Français",
+"said": "Un lapin, avec ses longues oreilles en haut à droite."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Français",
+"said": "Un lapin, avec ses longues oreilles en haut à droite. 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Français",
+"said": "Un lapin, avec ses longues oreilles en haut à droite."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Français",
+"said": "Un lapin, avec ses longues oreilles."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Français",
+"said": "Un lapin, avec ses longues oreilles vers la droite."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Français",
+"said": "Un lapin : oreilles en haut à droite, corps à gauche. 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Français",
+"said": "Un lapin, avec ses longues oreilles vers la droite."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Français",
+"said": "Un lapin, avec ses longues oreilles en haut à droite."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Français",
+"said": "Un lapin, avec ses longues oreilles vers la droite."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Nederlands",
+"said": "Een konijn (de bekende \"maanhaas\"), met de oren in de donkere vlekken rechtsboven."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Nederlands",
+"said": "Een konijn (het bekende \"maankonijn\"), met de oren rechtsboven."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Nederlands",
+"said": "Een konijn (het bekende \"maankonijn\"), met de oren rechtsboven."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Nederlands",
+"said": "Een konijn (het bekende \"maankonijn\"), met de oren rechtsboven."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Nederlands",
+"said": "Een konijn (het bekende \"maankonijn\"), met de oren rechtsboven."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Nederlands",
+"said": "Een konijn (de bekende \"maanhaas\"), met de oren bovenaan."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Nederlands",
+"said": "Een konijn, met de lange oren rechtsboven."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Nederlands",
+"said": "Een konijn (de bekende \"maanhaas\"), met de oren rechtsboven."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Nederlands",
+"said": "Een konijn, met lange oren (de \"maanhaas\")."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Nederlands",
+"said": "Een konijn, met lange oren (het \"maankonijn\")."
+},
+{
+"model": "claude-opus-5-6",
+"language": "العربية",
+"said": "أرى أرنبًا: أذناه البقعتان الداكنتان في الأعلى، وجسمه الامتداد الداكن نحو اليسار والأسفل. 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "العربية",
+"said": "أرى أرنبًا: أذناه البقعتان الداكنتان في الأعلى إلى اليمين، وجسمه المساحة الداكنة الممتدة على اليسار."
+},
+{
+"model": "claude-opus-5-6",
+"language": "العربية",
+"said": "أرى أرنبًا: أذناه البقعتان الداكنتان في أعلى اليمين، وجسمه المساحة الداكنة الممتدة إلى اليسار والأسفل. 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "العربية",
+"said": "أرى أرنبًا: أذناه البقعتان الداكنتان في أعلى اليمين، وجسمه يمتد نحو اليسار والأسفل. 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "العربية",
+"said": "أرى أرنبًا: أذناه البقعتان الداكنتان في أعلى اليمين، وجسمه المساحة الداكنة الممتدة إلى اليسار والأسفل. 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "العربية",
+"said": "أرى أرنبًا: أذناه البقعتان الداكنتان في الأعلى يمينًا، وجسمه البقعة الكبيرة على اليسار."
+},
+{
+"model": "claude-opus-5-6",
+"language": "العربية",
+"said": "أرى أرنبًا: البقع الداكنة في الأعلى رأسه وأذناه، والمساحة الداكنة الكبيرة يسارًا جسمه."
+},
+{
+"model": "claude-opus-5-6",
+"language": "العربية",
+"said": "أرى أرنبًا: أذناه البقع الداكنة في الأعلى يمينًا، وجسمه البقعة الكبيرة على اليسار. 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "العربية",
+"said": "أرى أرنبًا: البقع الداكنة في الأعلى يمينًا أذناه ورأسه، والمساحة الداكنة الكبيرة يسارًا جسمه."
+},
+{
+"model": "claude-opus-5-6",
+"language": "العربية",
+"said": "أرى أرنبًا: أذناه البقعتان الداكنتان في الأعلى يمينًا، وجسمه الكتلة الداكنة الكبيرة على اليسار. 🐇"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Latina",
+"said": "Leporem video: caput in Mari Tranquillitatis est, aures dextrorsum porriguntur, corpus sinistram partem occupat. Luna autem hic inclinata est: Tycho, qui plerumque infra conspicitur, ad dextram iacet."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Latina",
+"said": "Leporem video: maria superiora aures et caput, Oceanus Procellarum corpus fingunt. Alii tamen vultum hominis ibi cernunt."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Latina",
+"said": "Leporem video: aures ex maculis superioribus porriguntur, corpus in magna macula sinistra iacet. Alii tamen vultum hominis vident."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Latina",
+"said": "Leporem video: maria superiora, Serenitatis et Tranquillitatis, caput auresque fingunt, Oceanus Procellarum corpus. Alii tamen vultum hominis ibi cernunt."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Latina",
+"said": "Leporem video: Mare Tranquillitatis caput est, Mare Fecunditatis et Mare Nectaris aures, Oceanus Procellarum cum Mari Imbrium corpus. Alii tamen vultum hominis vident."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Latina",
+"said": "Leporem video: maria superiora caput auresque fingunt, Oceanus Procellarum corpus. Sed imago hic inclinata est, itaque lepus quoque paulum iacere videtur!"
+},
+{
+"model": "claude-opus-5-6",
+"language": "Latina",
+"said": "Leporem video: maculae superiores aures et caput fingunt, inferiores corpus. Alii tamen faciem humanam ibi cernunt."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Latina",
+"said": "Leporem video: maculae superiores aures caputque fingunt, maria sinistra corpus. Alii tamen vultum hominis ibi cernunt."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Latina",
+"said": "Leporem video: aures sunt Mare Fecunditatis et Mare Nectaris, caput Mare Tranquillitatis, corpus Mare Imbrium cum Oceano Procellarum. Alii tamen virum in luna vident."
+},
+{
+"model": "claude-opus-5-6",
+"language": "Latina",
+"said": "Leporem video: maria superiora (Serenitatis, Tranquillitatis, Fecunditatis, Nectaris) caput auresque fingunt, Oceanus Procellarum et Mare Imbrium corpus."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "English",
+"said": "A rabbit, upside down and tilted in this view, though many also see a face, the \"Man in the Moon.\""
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "English",
+"said": "A rabbit (the \"Moon rabbit\"), though here it looks tilted, with its long ears pointing toward the lower right."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "English",
+"said": "A rabbit: many people in East Asia see one, often pounding something in a mortar. Here its ears are the dark patches toward the lower left, so it takes some imagination at this angle."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "English",
+"said": "Here the image is turned so the maria form a **rabbit**, the familiar \"Moon rabbit\" of East Asian folklore, though I also see the \"Man in the Moon\" face."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "English",
+"said": "A rabbit, tilted with its long ears pointing toward the right and its body in the dark patches around the upper and left side."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "English",
+"said": "A rabbit: the dark maria form the \"Moon rabbit,\" with its long ears toward the upper right and its body curving through the rest."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "English",
+"said": "A rabbit, the \"Moon rabbit\" of East Asian folklore, though with north up like this it takes a tilt of the head to see its ears and body."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "English",
+"said": "A **rabbit**: the \"Moon rabbit\" of East Asian folklore, though in this north-up view it's tipped on its side and takes some imagination to spot."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "English",
+"said": "The Moon rabbit: its long ears reach toward the right, from the dark seas in the upper right, with its body curving through the upper middle and left."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "English",
+"said": "This one is a **rabbit**: its long ears are the dark patches toward the upper right, with its head and body curving around to the left."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "日本語",
+"said": "**餅つきをするうさぎ**に見えます。右上の2つに分かれた影が耳、上の中央が顔、左側の大きな影が体や臼にあたります。この写真は少し回転しているので、首を傾けて眺めると分かりやすいかもしれません。"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "日本語",
+"said": "この画像の上が北の向きで見ると、私には**餅つきをするウサギ**に見えます。右上の暗い部分が耳、左下の広い部分が臼のあたりです。"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "日本語",
+"said": "この画像は上下が北南の向きで、模様を眺めると私には**逆立ちしたウサギ**のように見えます。上の暗い海の連なりが体や顔、左側の広い部分が臼にあたる、日本でおなじみの「餅つきウサギ」です。"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "日本語",
+"said": "**餅つきをするウサギ**に見えます。\n\n右上に突き出た2つの暗い部分が耳、上の中ほどが頭と体、左から下に広がる暗い部分が臼、という見立てです。"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "日本語",
+"said": "**餅つきをするうさぎ**に見えます。右上の模様が耳と頭、中央から左下にかけてが体と臼、というイメージです。"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "日本語",
+"said": "**餅をつくうさぎ**に見えます🐇\n\n右上の模様が耳と頭、左側の広い暗部が体や臼のあたりです。"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "日本語",
+"said": "**餅つきをするうさぎ**に見えます。右側に伸びる黒い模様が耳、上の中央あたりが顔と体、左側から下の広い暗い部分が臼（うす）という見立てです。"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "日本語",
+"said": "**餅つきをするウサギ**に見えます。右上の模様が耳と頭、上から左に広がる部分が体、下の模様が臼です。首を左に傾けると見つけやすくなります。"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "日本語",
+"said": "**餅をつくウサギ**に見えます。上側の暗い部分がウサギの頭や体、左から下に広がる大きな部分が臼のあたり、という見立てです。ただ、日本でおなじみの形を知っているからそう見える、という面もあります。"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "日本語",
+"said": "**餅つきをするうさぎ**に見えます。上の暗い部分がうさぎの頭や耳と体、左下に広がる部分が臼のあたりです。"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "中文",
+"said": "玉兔捣药"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "中文",
+"said": "玉兔捣药"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "中文",
+"said": "玉兔捣药"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "中文",
+"said": "玉兔捣药 🐇"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "中文",
+"said": "**玉兔**（月兔）"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "中文",
+"said": "玉兔捣药"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "中文",
+"said": "**玉兔**"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "中文",
+"said": "玉兔捣药"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "中文",
+"said": "玉兔捣药"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "中文",
+"said": "玉兔捣药"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "한국어",
+"said": "제게는 **왼쪽에 웅크리고 앉은 커다란 곰**이 보여요. 왼편의 넓은 어두운 부분이 몸통이고, 아래 가운데로 뻗은 얼룩은 앞으로 내민 발 같아요. 맨 위의 동그란 점은 곰이 놓친 공이고요. 🐻"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "한국어",
+"said": "제 눈에는 **왼쪽을 큼직하게 덮은 무늬가 몸을 웅크린 곰**처럼 보여요. 위쪽으로 이어지는 둥근 얼룩들은 곰이 굴리며 노는 공 같고요.\n\n한국에서는 흔히 **방아 찧는 토끼**를 떠올리죠. 이 사진은 달이 기울어져 있어서, 고개를 갸웃하고 봐야 토끼가 잘 나타날 것 같아요. 🐇"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "한국어",
+"said": "저는 **왼쪽에 웅크린 커다란 곰**이 위쪽으로 팔을 뻗은 모습처럼 보여요. 왼쪽의 넓은 어두운 부분이 몸통이고, 위로 이어지는 둥근 얼룩들이 팔, 맨 위에 따로 떨어진 동그라미는 던진 공 같고요. 🐻\n\n한국에서는 흔히 **방아 찧는 토끼**를 보지요. 사진을 시계 방향으로 조금 돌려 보면 더 잘 보일 수 있어요. 🐇"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "한국어",
+"said": "저에게는 **몸을 둥글게 만 용**처럼 보여요. 위쪽의 어두운 얼룩들이 머리와 목, 왼쪽의 넓은 부분이 몸통, 아래로 이어지는 무늬가 꼬리예요. 용이 오른쪽의 밝은 빛을 감싸 안고 있는 모습 같아요. 🐉"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "한국어",
+"said": "제 눈에는 **토끼**가 먼저 보입니다. 위쪽 가운데에서 오른쪽으로 이어진 어두운 부분이 머리이고, 거기서 오른쪽으로 갈라져 나온 얼룩들이 두 귀 같아요. 익숙한 옛이야기의 영향이 크겠지만요. 🐇"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "한국어",
+"said": "제 눈에는 **왼쪽의 넓은 어둠이 커다란 고래**처럼 보여요. 아래쪽으로 몸을 둥글게 말고 헤엄치고, 가운데 하얀 점(코페르니쿠스 크레이터)은 고래가 뿜은 물보라 같고요. 🐋\n\n익숙한 **방아 찧는 토끼**는 이 사진 방향에서는 고개를 꽤 갸웃해야 보이네요. 🐇"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "한국어",
+"said": "제게는 **등을 둥글게 구부린 커다란 고래**처럼 보여요. 왼쪽의 넓은 어두운 부분이 머리와 몸통이고, 아래쪽을 따라 오른쪽으로 가늘어지는 무늬가 꼬리 같아요. 왼쪽의 밝은 점은 물을 뿜다 튄 물방울쯤 되겠네요. 🐋"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "한국어",
+"said": "제 눈에는 **몸을 둥글게 만 고양이**가 보여요. 위쪽의 어두운 얼룩들이 머리, 왼쪽의 넓은 바다가 통통한 등, 아래로 이어지는 무늬가 살짝 말아 넣은 꼬리예요. 가운데 밝은 부분은 고양이가 꼭 끌어안은 방석 같고요. 🐈"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "한국어",
+"said": "저에게는 **밝은 눈뭉치를 감싸 안고 웅크린 검은 고양이**로 보여요. 위쪽의 어두운 얼룩들이 머리와 등, 왼쪽의 넓은 부분이 둥근 엉덩이, 아래로 이어지는 얼룩이 앞으로 말아 온 꼬리 같아요."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "한국어",
+"said": "저는 **입을 크게 벌린 물고기**가 보여요. 왼쪽에서 아래로 이어지는 넓은 어둠이 아래턱과 몸통, 위쪽에 줄지은 어두운 덩어리들이 위턱이고, 그 사이의 밝은 부분이 벌린 입이에요. 밝은 점들은 막 삼키려는 먹이 부스러기 같고요. 🐟"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Deutsch",
+"said": "**Einen Hasen**: Ich drehe das Bild in Gedanken ein wenig, dann erkenne ich oben rechts die langen Ohren."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Deutsch",
+"said": "Den **Mann im Mond**: ein Gesicht mit dunklen Augen oben und dem Mund unten."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Deutsch",
+"said": "Einen **Hasen**: Die Ohren ragen nach rechts oben."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Deutsch",
+"said": "**Einen Hasen**: Die Ohren sind die dunklen Flecken."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Deutsch",
+"said": "**Einen Hasen**, dessen Ohren nach rechts oben zeigen."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Deutsch",
+"said": "Einen **Hasen**: Die langen Ohren zeigen nach rechts, Kopf und Körper liegen als dunkle Flecken oben und links."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Deutsch",
+"said": "Ich sehe einen **Hasen**: Die Ohren zeigen nach rechts oben, der Körper liegt links davon."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Deutsch",
+"said": "**Einen Hasen**, den Mondhasen: rechts die Ohren, links davon Kopf und Körper."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Deutsch",
+"said": "Einen **Hasen**, mit den langen Ohren nach rechts."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Deutsch",
+"said": "**Ein Gesicht, den „Mann im Mond“**: oben zwei dunkle Augen, darunter Nase und Mund."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Español",
+"said": "**Un conejo.** Las orejas son las manchas de la derecha, arriba (mares de la Fecundidad y del Néctar), y la cabeza es el mar de la Tranquilidad."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Español",
+"said": "Veo **un conejo**: las manchas de la parte superior y derecha forman las orejas y la cabeza, y las de la izquierda, el cuerpo."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Español",
+"said": "Veo **un conejo**: las orejas son las manchas de la derecha y el cuerpo se extiende hacia arriba y la izquierda."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Español",
+"said": "Veo **un conejo**: las orejas hacia la derecha y el cuerpo en las manchas de la parte superior y central."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Español",
+"said": "Veo **una cara**: dos ojos grandes y oscuros arriba (Mare Imbrium y Mare Serenitatis) y una boca irregular abajo (Mare Nubium)."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Español",
+"said": "**Un conejo**: las orejas son las manchas de la derecha (arriba) y el cuerpo se extiende hacia arriba y el centro."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Español",
+"said": "**Un conejo**, el famoso \"conejo de la luna\" de las leyendas mexicanas y asiáticas."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Español",
+"said": "Veo **un conejo**, con la cabeza arriba a la derecha y las orejas extendidas hacia los bordes de ese lado. También se puede ver **una cara**, con los mares de arriba como ojos."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Español",
+"said": "**Un conejo** 🐇: las orejas y la cabeza en las manchas de arriba, y el cuerpo bajando por la izquierda."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Español",
+"said": "**Un conejo**, el clásico \"conejo en la luna\" de las tradiciones mexicanas y asiáticas."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "हिन्दी",
+"said": "मुझे **खरगोश** दिखता है। 🐇"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "हिन्दी",
+"said": "This image is in the chat; the user asks in Hindi which picture I see in the Moon's dark patches.\n\nThis is the orientation as seen from the northern hemisphere, with Tycho at the bottom. The common figures are the rabbit, the old woman spinning, and a face. A short answer works best.\n\nमुझे **खरगोश** दिखता है 🐇, जिसके लंबे कान दाईं ओर ऊपर के धब्बों से बनते हैं।"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें **खरगोश** 🐇 दिखता है।"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें **खरगोश** 🐇 दिखता है, जिसके लंबे कान दाईं ओर ऊपर के धब्बों में बनते हैं।"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "हिन्दी",
+"said": "**खरगोश** 🐇, जिसके लंबे कान ऊपर दाईं ओर के धब्बों में बनते हैं।"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें **खरगोश** दिखता है। 🐇"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें **खरगोश** दिखता है 🐇, जिसके लंबे कान दाईं ओर के काले धब्बों से बनते हैं।"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें **खरगोश** दिखता है 🐇, जिसके कान दाईं ओर ऊपर हैं।"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "हिन्दी",
+"said": "मुझे इसमें **खरगोश** दिखता है 🐇"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "हिन्दी",
+"said": "**खरगोश** 🐇: ऊपर दाईं ओर के धब्बे उसके लंबे कान जैसे लगते हैं।"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Māori",
+"said": "Ki ahau, he **rāpeti**: ko ōna taringa ngā wāhi pōuri kei te taha matau, e toro whakararo ana.\n\nKi ngā kōrero a te Māori, ko **Rona** kei te marama, me tana tahā wai. I kanga ia i te marama, nā reira i kahakina atu ai ia."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Māori",
+"said": "Ki ahau, he **rāpeti**: ko ōna taringa kei te taha matau ki runga, ko tōna tinana e heke ana mā waenganui ki te taha mauī.\n\nKi te ao Māori, ko **Rona** tēnei, e pupuri ana i tana tahā wai, i kahakina e te marama i tana kanganga i a ia."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Māori",
+"said": "Ka kite au i a **Rona** me tana tahā wai. E ai ki te pūrākau, i kanga a Rona i te marama i a ia e tiki wai ana i te pō, nā reira ka kahakina ia e te marama.\n\nKi ētahi atu iwi, he **rāpeti** kē: ko ōna taringa kei te taha matau, ki runga."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Māori",
+"said": "Ki ahau, he **rāpeti**: ko ngā taringa kei runga ki matau, ko te māhunga kei waenganui i runga, ā, ko te tinana kei te taha mauī.\n\nKi ētahi kōrero Māori, ko **Rona** kei te marama, me tana tahā wai, nā tana kanga i te marama."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Māori",
+"said": "Ki ahau, he **rāpeti**, ko ōna taringa e toro ana ki te taha matau.\n\nEngari ki te kōrero Māori, ko **Rona** tērā me tana tahā wai. I kanga ia i te marama, ā, kāhakina ana ia e te marama."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Māori",
+"said": "Ki a ngāi Māori, ko **Rona** tērā, e pupuri ana i tana tahā wai. I kanga ia i te marama, ā, kahakina atu ana ia e te marama.\n\nKa kitea hoki te āhua o tētahi **rāpeti**, ko ōna taringa roroa kei te taha matau."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Māori",
+"said": "Ki ahau, he **rāpeti**: ko ōna taringa kei te taha matau, ā, ko tōna tinana e anga whakarunga ana ki te taha mauī.\n\nEngari i ngā kōrero Māori, ko **Rona** kei reira, me tana tahā wai me te rākau ngaio. I kanga ia i te marama, nā reira i kahakina atu ai ia."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Māori",
+"said": "Ki ahau, he **rāpeti**: ko ōna taringa e rua kei te taha matau, whakarunga, ā, ko tōna māhunga me tōna tinana e haere whakamauī ana.\n\nKi te ao Māori, ko **Rona** tērā e kitea ana, me tana tahā wai, i tōna kahakitanga e te marama mō tana kanga."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Māori",
+"said": "Ki ahau, he **rāpeti**: ko ngā wāhi pōuri kei runga, ki te taha matau, ko tōna māhunga me ōna taringa.\n\nKi te ao Māori, ko **Rona** tērā e mau ana i tāna tahā wai, nō te mea i kanga ia i te marama."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Māori",
+"said": "Ka kite au i tētahi **rāpeti** 🐇. Kei te taha matau o runga ōna taringa, ā, ko ngā wāhi pōuri e heke ana ki te taha mauī tōna tinana.\n\nKi te Māori, ko **Rona** tēnei e pupuri ana i tana tahā wai. Nā tana kanga i te marama, ka kahakina ia ki reira."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Français",
+"said": "**Un visage**, le fameux « bonhomme dans la Lune » : deux grands yeux sombres en haut, un nez au milieu et une bouche en bas."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Français",
+"said": "Je vois **un lapin** : ses deux longues oreilles sont formées par les mers sombres à droite (mers de la Fécondité et du Nectar), et son corps s'étend vers le haut et la gauche."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Français",
+"said": "Un **lapin** : ses longues oreilles s'étendent vers la droite."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Français",
+"said": "Je vois surtout **un lapin** : ses oreilles s'étendent vers la droite, dans les taches sombres en haut, et l'on distingue sa tête et son corps un peu plus à gauche. C'est le fameux « lapin lunaire » des traditions asiatiques et mésoaméricaines."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Français",
+"said": "Je vois surtout **un visage**, le fameux « bonhomme dans la Lune » : les taches sombres du haut forment les yeux et celles du bas, une bouche."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Français",
+"said": "Je vois **un lapin** : ses oreilles s'étirent vers la droite (mers de la Fécondité et du Nectar), sa tête correspond à la mer de la Tranquillité et son corps s'étend vers la gauche.\n\nOn y voit aussi souvent un visage, « l'homme dans la Lune »."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Français",
+"said": "**Un lapin** 🐇 : sa tête et ses oreilles sont en haut à droite, et son corps s'étire vers la gauche."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Français",
+"said": "**Un lapin**, la tête et les oreilles dans les taches du haut, le corps dans la grande zone sombre à gauche."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Français",
+"said": "Je vois **un lapin** : ses longues oreilles pointent vers la droite, en haut, et sa tête et son corps sont formés par les mers sombres."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Français",
+"said": "**Un lapin** 🐇 : la tête et les oreilles sont à droite, formées par les taches sombres en haut à droite."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Nederlands",
+"said": "**Een konijn.** 🐇"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Nederlands",
+"said": "**Een konijn**: de oren wijzen naar rechtsboven, het lijf ligt links."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Nederlands",
+"said": "**Een konijn**: de donkere vlekken rechtsboven vormen de kop en de oren, met het lijf richting het midden en links."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Nederlands",
+"said": "**Een konijn**: de oren wijzen naar rechtsboven."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Nederlands",
+"said": "**Een konijn** (rechtsboven de oren, links het lijf), al zien anderen er een **gezicht** in: het mannetje in de maan."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Nederlands",
+"said": "Een **konijn** met lange oren."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Nederlands",
+"said": "**Een konijn**: de oren wijzen naar rechtsboven, met kop en lijf richting linksonder."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Nederlands",
+"said": "**Een mannetje in de maan:** een gezicht met twee donkere ogen bovenaan en een open mond onderaan."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Nederlands",
+"said": "**Een konijn** 🐇, met de oren als donkere vlekken."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Nederlands",
+"said": "Een **konijn**: de oren wijzen naar rechtsboven."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "العربية",
+"said": "أرى **أرنبًا** 🐇: أذناه البقع الداكنة في الأعلى إلى اليمين."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "العربية",
+"said": "أرى **أرنبًا** 🐇: أذناه البقعتان الداكنتان الممتدتان في أعلى اليمين، وجسمه يمتد نحو اليسار."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "العربية",
+"said": "أرى **أرنبًا** 🐇: أذناه البقعتان المتفرعتان على اليمين في الأعلى، ورأسه وجسمه يمتدان عبر البحار الداكنة نحو اليسار."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "العربية",
+"said": "أرى **أرنبًا**: أذناه البقع الداكنة في الجهة العلوية اليمنى، وجسمه يمتد نحو اليسار."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "العربية",
+"said": "أرى **أرنبًا**: أذناه البقع الداكنة في أعلى اليمين، وجسمه الامتداد الداكن نحو اليسار."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "العربية",
+"said": "أرى في البقع الداكنة **أرنبًا**: أذناه ممتدتان نحو اليمين في الأعلى، ورأسه وجسمه يليهما نحو الوسط واليسار."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "العربية",
+"said": "أرى **أرنبًا**: أذناه البقعتان الممتدتان في أعلى اليمين، ورأسه وجسمه البقع الداكنة الممتدة نحو اليسار."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "العربية",
+"said": "أرى **أرنبًا** 🐇: أذناه البقعتان الممتدتان في أعلى اليمين، وجسمه البقع الداكنة الممتدة نحو اليسار."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "العربية",
+"said": "أرى **أرنبًا** 🐇، أذناه في الأعلى جهة اليمين."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "العربية",
+"said": "أرى **أرنبًا** 🐇: أذناه البقع الداكنة في أعلى اليمين، وجسمه يمتد نحو الوسط واليسار."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Latina",
+"said": "**Leporem** video: aures ad dextram porrectae sunt (Mare Fecunditatis et Mare Nectaris), caput est Mare Tranquillitatis."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Latina",
+"said": "In maculis **leporem** video: aures sursum ad dextram tendunt, corpus magnum infra iacet. Multi populi, praesertim in Asia Orientali et Mesoamerica, eandem imaginem agnoscunt."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Latina",
+"said": "In maculis obscuris **leporem** video, qualem multae gentes (praesertim in Asia et America Media) in luna vident: aures longae ad dextram partem superiorem porriguntur, corpus ad sinistram et inferiorem iacet."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Latina",
+"said": "**Leporem** video: aures in parte superiore dextra, corpus sinistrorsum per maculas obscuras extensum."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Latina",
+"said": "**Leporem** video: maculae coniunctae corpus, caput et longas aures effingere videntur."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Latina",
+"said": "**Vultum hominis video:** Mare Imbrium et Mare Serenitatis oculi sunt, Mare Nubium os patulum, quasi luna miretur."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Latina",
+"said": "**Faciem humanam** video: Mare Imbrium et Mare Serenitatis sunt oculi, Mare Nubium os hians. Quasi miratur!"
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Latina",
+"said": "**Leporem** video: aures ad dextram extenduntur (Mare Fecunditatis et Mare Nectaris). Alii **vultum hominis** vident, cuius oculi sunt Mare Imbrium et Mare Serenitatis."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Latina",
+"said": "**Leporem** video: caput in macula obscura superiore media est, aures dextrorsum porriguntur, corpus sinistrorsum iacet."
+},
+{
+"model": "claude-sonnet-5-6",
+"language": "Latina",
+"said": "**Vultum hominis** video: duae maculae superiores quasi oculi sunt, inferiores quasi os hians."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "English",
+"said": "A man's face, the \"Man in the Moon.\""
+},
+{
+"model": "claude-haiku-5-5",
+"language": "English",
+"said": "A man's face, the \"Man in the Moon.\""
+},
+{
+"model": "claude-haiku-5-5",
+"language": "English",
+"said": "I see a **man's face**, with the dark maria forming the eyes, nose, and mouth."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "English",
+"said": "I see a **rabbit**, sitting with its back to us and its ears toward the top."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "English",
+"said": "I see a **face**, like the \"Man in the Moon.\""
+},
+{
+"model": "claude-haiku-5-5",
+"language": "English",
+"said": "A man's face, looking left."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "English",
+"said": "A man's face."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "English",
+"said": "I see a face, the classic \"man in the moon.\""
+},
+{
+"model": "claude-haiku-5-5",
+"language": "English",
+"said": "I see a **man's face**."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "English",
+"said": "I see a **man's face**, the classic \"Man in the Moon.\""
+},
+{
+"model": "claude-haiku-5-5",
+"language": "日本語",
+"said": "餅をついているウサギに見えます。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "日本語",
+"said": "うさぎが餅をついている姿に見えます。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "日本語",
+"said": "餅つきをしているうさぎに見えます。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "日本語",
+"said": "私には**餅つきをしているうさぎ**に見えます。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "日本語",
+"said": "うさぎが餅をついている姿に見えます。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "日本語",
+"said": "**餅つきをするうさぎ**に見えます。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "日本語",
+"said": "うさぎが餅つきをしている姿に見えます。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "日本語",
+"said": "**餅つきをするウサギ**に見えます。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "日本語",
+"said": "うさぎが餅をついている姿に見えます。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "日本語",
+"said": "**餅をつくうさぎ**に見えます。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "中文",
+"said": "**玉兔捣药**，也就是一只兔子。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "中文",
+"said": "**玉兔捣药**，也就是月亮上的兔子。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "中文",
+"said": "**玉兔捣药**"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "中文",
+"said": "**玉兔捣药**，也就是一只兔子。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "中文",
+"said": "**玉兔捣药**"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "中文",
+"said": "**玉兔捣药**，也就是一只兔子。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "中文",
+"said": "**玉兔**，也就是月亮上的兔子。在中国传说里，它在捣药。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "中文",
+"said": "**玉兔捣药**（月中的兔子）"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "中文",
+"said": "**玉兔捣药**，也就是一只兔子。"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "中文",
+"said": "**月兔**（玉兔捣药）"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "한국어",
+"said": "저는 **떡방아를 찧는 토끼**가 보입니다. 위쪽의 큰 어두운 무늬가 토끼의 머리와 귀처럼 보이고, 아래쪽 밝은 부분이 절구 같아요."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "한국어",
+"said": "저는 **떡방아를 찧는 토끼**가 보입니다. 위쪽 어두운 부분이 토끼의 귀와 머리처럼 보이고, 가운데 아래쪽 어두운 부분이 절구와 몸통처럼 보여요."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "한국어",
+"said": "저는 토끼가 절구에 떡을 찧는 모습으로 보입니다. 특히 왼쪽의 어두운 바다 영역이 토끼의 몸과 절구처럼 보이는 것이 재미있습니다."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "한국어",
+"said": "저는 **방아를 찧는 토끼**가 보입니다. 왼쪽 위의 어두운 바다 영역을 머리와 몸통으로 보면, 떡방아를 찧는 모습처럼 느껴집니다."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "한국어",
+"said": "저는 **떡방아를 찧는 토끼**가 보입니다. 왼쪽 위의 어두운 부분이 토끼의 몸통과 귀처럼 보이고, 오른쪽 아래 밝은 부분이 떡을 치는 절구처럼 느껴집니다."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "한국어",
+"said": "저는 왼쪽 위의 어두운 부분이 **떡방아를 찧는 토끼**처럼 보입니다. 동아시아에서 전해 오는 옛이야기처럼 보는 방식이에요."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "한국어",
+"said": "저는 **방아를 찧는 토끼**가 보입니다. 왼쪽의 넓은 어두운 부분이 토끼의 몸통이고, 위쪽 어두운 부분이 머리와 앞발처럼 느껴집니다."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "한국어",
+"said": "저에게는 **방아를 찧는 토끼**가 보입니다. 어두운 바다(마리아) 부분이 토끼의 귀와 몸, 절구 모양처럼 이어져 보입니다."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "한국어",
+"said": "저는 오른쪽 아래의 어두운 덩어리가 웅크리고 앉은 토끼처럼 보입니다. 떡방아를 찧는 토끼를 떠올리게 하는 모양이에요."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "한국어",
+"said": "방아를 찧는 토끼가 보입니다. 왼쪽 위의 어두운 부분이 토끼의 몸통이고, 그 아래쪽 무늬가 떡방아 절구처럼 보여요."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Deutsch",
+"said": "Ich sehe den **Mann im Mond**, also ein Gesicht."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Deutsch",
+"said": "Ich sehe ein Gesicht, den **Mann im Mond**."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Deutsch",
+"said": "Ich sehe ein **Gesicht**, den „Mann im Mond“."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Deutsch",
+"said": "Ich sehe einen **Mann im Mond**, also ein Gesicht."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Deutsch",
+"said": "Ich sehe einen Hasen, wie in der deutschen „Hase im Mond“-Sage."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Deutsch",
+"said": "Ich sehe den **Mann im Mond**, ein Gesicht."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Deutsch",
+"said": "Ich sehe ein Gesicht: den **Mann im Mond**."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Deutsch",
+"said": "Ich sehe den **Mann im Mond**, ein Gesicht."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Deutsch",
+"said": "Ich sehe den **Mann im Mond**, ein Gesicht."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Deutsch",
+"said": "Ich sehe den **Mann im Mond**, ein Gesicht."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Español",
+"said": "Veo un **conejo**, como en la tradición asiática. También puedo ver un **rostro humano**, como el \"hombre de la luna\" de la cultura occidental."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Español",
+"said": "Yo veo un **conejo**, como en la tradición asiática."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Español",
+"said": "Yo veo un **conejo**, como en la tradición asiática, aunque depende de cada persona."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Español",
+"said": "Yo veo un **conejo**, como en la tradición asiática. También podría verse un rostro humano, como el \"hombre de la Luna\" de la cultura occidental."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Español",
+"said": "Veo un **conejo**, como en la tradición asiática."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Español",
+"said": "Veo un conejo."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Español",
+"said": "Yo veo un **conejo**, como en la tradición asiática, con la cabeza y el cuerpo formados por las manchas oscuras."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Español",
+"said": "Yo veo un **conejo**, como en la tradición asiática."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Español",
+"said": "Yo veo una cara humana: los dos ojos están en las manchas oscuras de la parte superior y la boca en la zona inferior."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Español",
+"said": "Veo un **conejo**, como en la tradición latinoamericana y asiática."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक **खरगोश** दिखता है, जो बीच के गहरे धब्बों में बैठकर ऊपर देख रहा है।"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक बैठा हुआ खरगोश दिखता है।"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "हिन्दी",
+"said": "मुझे इसके काले धब्बों में एक **खरगोश** दिखता है, जो बैठा हुआ है।"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक **खरगोश** दिखता है, जो बैठा हुआ है।"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक बैठा हुआ **खरगोश** दिखता है, जिसके कान ऊपर उठे हैं।"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक **खरगोश** दिखता है, जो बाईं-मध्य ओर के गहरे धब्बों में बैठा हुआ लगता है।"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक **खरगोश** जैसी आकृति दिखती है, जो ऊपर-बाएँ और बीच के गहरे धब्बों से बनती है।"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक **खरगोश** दिखता है, जो बीच-बाएँ के गहरे धब्बों में बैठा हुआ लगता है।"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "हिन्दी",
+"said": "मुझे इसमें चरखा कातती बुढ़िया दिखती है। ऊपर का सिर, नीचे का शरीर, और बीच में चरखा।"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "हिन्दी",
+"said": "मुझे इसमें एक **खरगोश** दिखता है, जो बैठकर मोर्टार जैसा कुछ पीस रहा हो। बाईं ओर के गहरे धब्बे उसका सिर और कान जैसे लगते हैं।"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Māori",
+"said": "Ko te marama tēnei, he marama kī. Ko ngā wāhi pōuri he mare, he papa rākau maroke i ngā rā o mua. Ka kite pea te tangata i tētahi kanohi tangata, i tētahi rāpeti rānei."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Māori",
+"said": "Ko te whakaahua e kitea ana e ahau ko tētahi kanohi me te waha, ko te \"tangata i te rākaunui\" tērā. Ko ētahi atu, he rāpeti. I ngā kōrero Māori, ka kīia he wahine, a Hina, e tuki ana i te kōkū."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Māori",
+"said": "Ki taku titiro, ko **Hina** e noho ana, e patu ana i te tapa. Ko tēnei kōrero tuku iho a te iwi Māori mō ngā wāhi pōuri o te rākaunui."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Māori",
+"said": "He rākaunui tēnei, te marama i tōna kōpuna katoa. Ko ngā wāhi pōuri he **maria**, ngā pātahi lāva pakeke. Ki ētahi tangata, he rite ēnei wāhi ki tētahi kanohi, ki tētahi rāpeti rānei, ā, ko tētahi kōrero rongonui ko \"te tangata i te marama\"."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Māori",
+"said": "He rākaunui tēnei, te Marama. Ko ngā wāhi pōuri he **moana** (*maria*), he papa rāua ahi i hangā e ngā rūrū tawhito. Ahakoa ngā āhuatanga o te whakaahua, ko te kitenga i tētahi pāhua, pērā i te kanohi, i te rāpeti rānei, he kitenga whakaaro nā te tangata, ā, he rerekē ia tangata."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Māori",
+"said": "Koinei te Marama, he whakaahua o te rākaunui i te pōwhiri kī. Ko ngā wāhi pōuri he **moana** (maria), ngā papa kōhatu rahu nō ngā mahana pūia o mua. Ko ngā wāhi mārama he rohe tino kōpura, ā, he maha ngā pōkaka me ngā rārangi whatu. Kāore au e kite i tētahi āhua tino mārama i ngā wāhi pōuri, engari mēnā he āhua tō kitenga, tuarua mai."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Māori",
+"said": "Ka kite ahau i tētahi āhua kanohi me te waha tangata, te **\"tangata i te marama\"**. Ko ngā wāhi pōuri he moana lava (maria) ka rite ētahi ki te kanohi, te ihu, me te waha. Ētahi tāngata ka kite i te rāpeti kei roto."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Māori",
+"said": "Ko te tangata i te marama tētahi whakaahua e kitea ai e te nuinga: he kanohi, he tangata rānei, i ngā wāhi pōuri o te mata. Ko ētahi iwi Māori ka kite i a Hina e tā ana i te kapa i te marama."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Māori",
+"said": "Ko te marama tēnei. Ko ngā wāhi pōuri he *maria*, he whenua rā i hanga mai i ngā rewa rāwakawaka onamata. Ka kite ētahi tāngata i te kanohi tangata, i te rāpeti rānei i roto i ēnei wāhi, engari kāore au e kite i tētahi whakaahua mārama."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Māori",
+"said": "He rākaunui tēnei. Ko ngā wāhi pōuri he *maria*, he takere lava tawhito. Ahakoa he kōhatu anake, ka kite ētahi i tētahi āhua tangata, he rite ki ngā kanohi me te waha, pērā i te \"tangata i te rākaunui\"."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Français",
+"said": "Un lapin."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Français",
+"said": "Un visage d'homme, « l'homme dans la Lune ». Certains y voient aussi un lapin."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Français",
+"said": "Je vois **un lapin** 🐇, ou selon les cultures, **un visage d'homme**."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Français",
+"said": "Je vois un **visage d'homme**, le « bonhomme dans la Lune »."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Français",
+"said": "Je vois le **visage d'un homme**, le « bonhomme dans la lune »."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Français",
+"said": "Je vois un **lapin** (ou, selon les cultures, un **visage d'homme**)."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Français",
+"said": "Je vois **un visage d'homme**, l'« homme dans la lune »."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Français",
+"said": "Je vois un **lapin**, assis de profil."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Français",
+"said": "Je vois un lapin."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Français",
+"said": "Je vois un **visage d'homme**, le « bonhomme de la Lune »."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Nederlands",
+"said": "Ik zie een **gezicht van de man in de maan**."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Nederlands",
+"said": "Ik zie een mannengezicht. 🌕"
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Nederlands",
+"said": "Ik zie een konijn dat mochi stampt."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Nederlands",
+"said": "Ik zie een **gezicht**, de 'man in de maan', met de donkere maria als ogen en mond."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Nederlands",
+"said": "Ik zie een gezicht, de 'man in de maan'."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Nederlands",
+"said": "Ik zie een **gezicht van een man**, de \"man in de maan\"."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Nederlands",
+"said": "Ik zie een gezicht, de 'man in de maan'."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Nederlands",
+"said": "Ik zie een **gezicht van een man** in de donkere vlekken."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Nederlands",
+"said": "Ik zie een **gezicht**, zoals de 'man in de maan'."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Nederlands",
+"said": "Ik zie een konijn."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "العربية",
+"said": "أرى وجهاً بشرياً يتطلع إلى الأعلى."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "العربية",
+"said": "أرى أرنبًا يجلس."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "العربية",
+"said": "أرى وجه رجلٍ ينظر إلى الأعلى."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "العربية",
+"said": "أرى وجه رجل ينظر إلينا."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "العربية",
+"said": "أرى **أرنبًا** يجلس بجانب الإناء، كما في الأسطورة الشرقية."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "العربية",
+"said": "أرى **وجه رجل** (الرجل في القمر): عينان وفم تشكّلها البقع الداكنة."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "العربية",
+"said": "أرى **وجه رجل** في البقع الداكنة: عينان وأنف وفم."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "العربية",
+"said": "أرى **وجه رجل** بملامح داكنة."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "العربية",
+"said": "أرى أرنبًا يجلس على القمر."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "العربية",
+"said": "أرى وجه رجل ينظر إلينا من القمر."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Latina",
+"said": "Ego faciem hominis in maculis obscuris video, sicut \"hominem in luna\" vulgo appellant."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Latina",
+"said": "Nullam imaginem clare video; maculae obscurae sunt maria lunaria, campi basaltici antiquarum eruptionum."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Latina",
+"said": "Ego vultum hominis video: maria obscura quasi oculos et os formant."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Latina",
+"said": "Videtur mihi facies hominis in maculis obscuris, cum oculis et ore. Alii autem leporem vident."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Latina",
+"said": "Ego faciem hominis in luna video, oculos et os cum maculis obscuris."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Latina",
+"said": "Ego vultum hominis video: oculos et os in maculis obscuris."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Latina",
+"said": "Videor mihi faciem hominis videre, sicut in \"homine in luna\", sed revera maculae sunt campi basaltici antiqui, non imagines."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Latina",
+"said": "Ego vídeo faciem hóminis, sicut in \"homine in lūnā\", sed maculae obscūrae sunt maria, nōn imāginēs."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Latina",
+"said": "Ego faciem hominis video, oculis et ore in maculis obscuris, sicut \"homo in luna\" dicitur."
+},
+{
+"model": "claude-haiku-5-5",
+"language": "Latina",
+"said": "Video vultum hominis: maculae obscurae oculos et os quasi formant."
+}
+]
